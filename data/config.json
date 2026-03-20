@@ -1,0 +1,5 @@
+{
+  "hero_name": "DeuceySevens",
+  "ranges_dir": "data/preflop_ranges",
+  "db_path": "data/sessions.db"
+}

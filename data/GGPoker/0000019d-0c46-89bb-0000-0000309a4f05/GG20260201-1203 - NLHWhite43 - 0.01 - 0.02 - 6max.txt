@@ -1,0 +1,4501 @@
+Poker Hand #HD2710349178: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 09:13:32
+Table 'NLHWhite43' 6-max Seat #1 is the button
+Seat 1: 6d3704ce ($2.36 in chips)
+Seat 2: 6916cd33 ($2.23 in chips)
+Seat 3: Hero ($3.24 in chips)
+Seat 4: 822bc1f1 ($4.67 in chips)
+Seat 5: f18eec72 ($1.88 in chips)
+Seat 6: da1e4ca4 ($2.09 in chips)
+6916cd33: posts small blind $0.01
+Hero: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 6916cd33 
+Dealt to Hero [Kd 8c]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+822bc1f1: folds
+f18eec72: folds
+da1e4ca4: folds
+6d3704ce: folds
+6916cd33: raises $0.04 to $0.06
+Hero: folds
+Uncalled bet ($0.04) returned to 6916cd33
+*** SHOWDOWN ***
+6916cd33 collected $0.04 from pot
+*** SUMMARY ***
+Total pot $0.04 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: 6d3704ce (button) folded before Flop (didn't bet)
+Seat 2: 6916cd33 (small blind) collected ($0.04)
+Seat 3: Hero (big blind) folded before Flop
+Seat 4: 822bc1f1 folded before Flop (didn't bet)
+Seat 5: f18eec72 folded before Flop (didn't bet)
+Seat 6: da1e4ca4 folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710349072: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 09:12:44
+Table 'NLHWhite43' 6-max Seat #6 is the button
+Seat 1: 6d3704ce ($2.37 in chips)
+Seat 2: 6916cd33 ($2.25 in chips)
+Seat 3: Hero ($3.24 in chips)
+Seat 4: 822bc1f1 ($4.38 in chips)
+Seat 5: f18eec72 ($2.19 in chips)
+Seat 6: da1e4ca4 ($2.09 in chips)
+6d3704ce: posts small blind $0.01
+6916cd33: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 6916cd33 
+Dealt to Hero [3s Tc]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+Hero: folds
+822bc1f1: raises $0.04 to $0.06
+f18eec72: raises $0.12 to $0.18
+da1e4ca4: folds
+6d3704ce: folds
+6916cd33: folds
+822bc1f1: calls $0.12
+*** FLOP *** [Kh Ac Js]
+822bc1f1: checks
+f18eec72: bets $0.13
+822bc1f1: raises $0.13 to $0.26
+f18eec72: folds
+Uncalled bet ($0.13) returned to 822bc1f1
+*** SHOWDOWN ***
+822bc1f1 collected $0.6 from pot
+*** SUMMARY ***
+Total pot $0.65 | Rake $0.03 | Jackpot $0.02 | Bingo $0 | Fortune $0 | Tax $0
+Board [Kh Ac Js]
+Seat 1: 6d3704ce (small blind) folded before Flop
+Seat 2: 6916cd33 (big blind) folded before Flop
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 4: 822bc1f1 won ($0.6)
+Seat 5: f18eec72 folded on the Flop
+Seat 6: da1e4ca4 (button) folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710349025: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 09:12:25
+Table 'NLHWhite43' 6-max Seat #5 is the button
+Seat 1: 6d3704ce ($2.39 in chips)
+Seat 2: 6916cd33 ($2.25 in chips)
+Seat 3: Hero ($3.24 in chips)
+Seat 4: 822bc1f1 ($4.35 in chips)
+Seat 5: f18eec72 ($2.19 in chips)
+Seat 6: da1e4ca4 ($2.1 in chips)
+da1e4ca4: posts small blind $0.01
+6d3704ce: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 6916cd33 
+Dealt to Hero [5d Jd]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+6916cd33: folds
+Hero: folds
+822bc1f1: raises $0.03 to $0.05
+f18eec72: folds
+da1e4ca4: folds
+6d3704ce: folds
+Uncalled bet ($0.03) returned to 822bc1f1
+*** SHOWDOWN ***
+822bc1f1 collected $0.05 from pot
+*** SUMMARY ***
+Total pot $0.05 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: 6d3704ce (big blind) folded before Flop
+Seat 2: 6916cd33 folded before Flop (didn't bet)
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 4: 822bc1f1 collected ($0.05)
+Seat 5: f18eec72 (button) folded before Flop (didn't bet)
+Seat 6: da1e4ca4 (small blind) folded before Flop
+
+
+Poker Hand #HD2710348871: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 09:11:21
+Table 'NLHWhite43' 6-max Seat #4 is the button
+Seat 1: 6d3704ce ($2.39 in chips)
+Seat 2: 6916cd33 ($2.25 in chips)
+Seat 3: Hero ($3.51 in chips)
+Seat 4: 822bc1f1 ($4.35 in chips)
+Seat 5: f18eec72 ($1.93 in chips)
+Seat 6: da1e4ca4 ($2.12 in chips)
+f18eec72: posts small blind $0.01
+da1e4ca4: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 6916cd33 
+Dealt to Hero [Jd Qs]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+6d3704ce: folds
+6916cd33: folds
+Hero: raises $0.03 to $0.05
+822bc1f1: folds
+f18eec72: raises $0.07 to $0.12
+da1e4ca4: folds
+Hero: calls $0.07
+*** FLOP *** [Kc 9c Ac]
+f18eec72: checks
+Hero: checks
+*** TURN *** [Kc 9c Ac] [5c]
+f18eec72: checks
+Hero: bets $0.15
+f18eec72: calls $0.15
+*** RIVER *** [Kc 9c Ac 5c] [3h]
+f18eec72: checks
+Hero: checks
+f18eec72: shows [9h 9d] (three of a kind, Nines)
+Hero: shows [Jd Qs] (Ace high)
+*** SHOWDOWN ***
+f18eec72 collected $0.53 from pot
+*** SUMMARY ***
+Total pot $0.56 | Rake $0.03 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [Kc 9c Ac 5c 3h]
+Seat 1: 6d3704ce folded before Flop (didn't bet)
+Seat 2: 6916cd33 folded before Flop (didn't bet)
+Seat 3: Hero showed [Jd Qs] and lost with Ace high
+Seat 4: 822bc1f1 (button) folded before Flop (didn't bet)
+Seat 5: f18eec72 (small blind) showed [9h 9d] and won ($0.53) with three of a kind, Nines
+Seat 6: da1e4ca4 (big blind) folded before Flop
+
+
+Poker Hand #HD2710348764: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 09:10:37
+Table 'NLHWhite43' 6-max Seat #3 is the button
+Seat 1: 6d3704ce ($2.39 in chips)
+Seat 2: 6916cd33 ($2.18 in chips)
+Seat 3: Hero ($3.51 in chips)
+Seat 4: 822bc1f1 ($4.36 in chips)
+Seat 5: f18eec72 ($1.99 in chips)
+Seat 6: da1e4ca4 ($2.12 in chips)
+822bc1f1: posts small blind $0.01
+f18eec72: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 6916cd33 
+Dealt to Hero [Js 5c]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+da1e4ca4: folds
+6d3704ce: folds
+6916cd33: raises $0.04 to $0.06
+Hero: folds
+822bc1f1: folds
+f18eec72: calls $0.04
+*** FLOP *** [7d Ad 6c]
+f18eec72: checks
+6916cd33: checks
+*** TURN *** [7d Ad 6c] [Tc]
+f18eec72: checks
+6916cd33: bets $0.1
+f18eec72: folds
+Uncalled bet ($0.1) returned to 6916cd33
+*** SHOWDOWN ***
+6916cd33 collected $0.13 from pot
+*** SUMMARY ***
+Total pot $0.13 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [7d Ad 6c Tc]
+Seat 1: 6d3704ce folded before Flop (didn't bet)
+Seat 2: 6916cd33 won ($0.13)
+Seat 3: Hero (button) folded before Flop (didn't bet)
+Seat 4: 822bc1f1 (small blind) folded before Flop
+Seat 5: f18eec72 (big blind) folded on the Turn
+Seat 6: da1e4ca4 folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710348723: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 09:10:16
+Table 'NLHWhite43' 6-max Seat #2 is the button
+Seat 1: 6d3704ce ($2.39 in chips)
+Seat 2: 6916cd33 ($2.18 in chips)
+Seat 3: Hero ($3.52 in chips)
+Seat 4: 822bc1f1 ($4.38 in chips)
+Seat 5: f18eec72 ($1.96 in chips)
+Seat 6: da1e4ca4 ($2.12 in chips)
+Hero: posts small blind $0.01
+822bc1f1: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 6916cd33 
+Dealt to Hero [Qd Ts]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+f18eec72: raises $0.04 to $0.06
+da1e4ca4: folds
+6d3704ce: folds
+6916cd33: folds
+Hero: folds
+822bc1f1: folds
+Uncalled bet ($0.04) returned to f18eec72
+*** SHOWDOWN ***
+f18eec72 collected $0.05 from pot
+*** SUMMARY ***
+Total pot $0.05 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: 6d3704ce folded before Flop (didn't bet)
+Seat 2: 6916cd33 (button) folded before Flop (didn't bet)
+Seat 3: Hero (small blind) folded before Flop
+Seat 4: 822bc1f1 (big blind) folded before Flop
+Seat 5: f18eec72 collected ($0.05)
+Seat 6: da1e4ca4 folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710348691: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 09:10:00
+Table 'NLHWhite43' 6-max Seat #1 is the button
+Seat 1: 6d3704ce ($2.39 in chips)
+Seat 2: 6916cd33 ($2.19 in chips)
+Seat 3: Hero ($3.54 in chips)
+Seat 4: 822bc1f1 ($4.38 in chips)
+Seat 5: f18eec72 ($1.93 in chips)
+Seat 6: da1e4ca4 ($2.12 in chips)
+6916cd33: posts small blind $0.01
+Hero: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 6916cd33 
+Dealt to Hero [Kc 8c]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+822bc1f1: folds
+f18eec72: raises $0.06 to $0.08
+da1e4ca4: folds
+6d3704ce: folds
+6916cd33: folds
+Hero: folds
+Uncalled bet ($0.06) returned to f18eec72
+*** SHOWDOWN ***
+f18eec72 collected $0.05 from pot
+*** SUMMARY ***
+Total pot $0.05 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: 6d3704ce (button) folded before Flop (didn't bet)
+Seat 2: 6916cd33 (small blind) folded before Flop
+Seat 3: Hero (big blind) folded before Flop
+Seat 4: 822bc1f1 folded before Flop (didn't bet)
+Seat 5: f18eec72 collected ($0.05)
+Seat 6: da1e4ca4 folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710348607: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 09:09:23
+Table 'NLHWhite43' 6-max Seat #6 is the button
+Seat 1: 6d3704ce ($2.45 in chips)
+Seat 2: 6916cd33 ($2.13 in chips)
+Seat 3: Hero ($3.54 in chips)
+Seat 4: 822bc1f1 ($4.38 in chips)
+Seat 5: f18eec72 ($1.93 in chips)
+Seat 6: da1e4ca4 ($2.12 in chips)
+6d3704ce: posts small blind $0.01
+6916cd33: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 6916cd33 
+Dealt to Hero [8c 2c]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+Hero: folds
+822bc1f1: folds
+f18eec72: folds
+da1e4ca4: folds
+6d3704ce: raises $0.04 to $0.06
+6916cd33: raises $0.14 to $0.2
+6d3704ce: folds
+Uncalled bet ($0.14) returned to 6916cd33
+*** SHOWDOWN ***
+6916cd33 collected $0.12 from pot
+*** SUMMARY ***
+Total pot $0.12 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: 6d3704ce (small blind) folded before Flop
+Seat 2: 6916cd33 (big blind) collected ($0.12)
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 4: 822bc1f1 folded before Flop (didn't bet)
+Seat 5: f18eec72 folded before Flop (didn't bet)
+Seat 6: da1e4ca4 (button) folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710348545: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 09:08:56
+Table 'NLHWhite43' 6-max Seat #5 is the button
+Seat 1: 6d3704ce ($2.47 in chips)
+Seat 2: 6916cd33 ($2.13 in chips)
+Seat 3: Hero ($3.54 in chips)
+Seat 4: 822bc1f1 ($4.38 in chips)
+Seat 5: f18eec72 ($1.97 in chips)
+Seat 6: da1e4ca4 ($2.06 in chips)
+da1e4ca4: posts small blind $0.01
+6d3704ce: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 6916cd33 
+Dealt to Hero [6s 3d]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+6916cd33: folds
+Hero: folds
+822bc1f1: folds
+f18eec72: raises $0.02 to $0.04
+da1e4ca4: raises $0.2 to $0.24
+6d3704ce: folds
+f18eec72: folds
+Uncalled bet ($0.2) returned to da1e4ca4
+*** SHOWDOWN ***
+da1e4ca4 collected $0.1 from pot
+*** SUMMARY ***
+Total pot $0.1 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: 6d3704ce (big blind) folded before Flop
+Seat 2: 6916cd33 folded before Flop (didn't bet)
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 4: 822bc1f1 folded before Flop (didn't bet)
+Seat 5: f18eec72 (button) folded before Flop
+Seat 6: da1e4ca4 (small blind) collected ($0.1)
+
+
+Poker Hand #HD2710348484: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 09:08:26
+Table 'NLHWhite43' 6-max Seat #4 is the button
+Seat 1: 6d3704ce ($2.47 in chips)
+Seat 2: 6916cd33 ($2.13 in chips)
+Seat 3: Hero ($3.54 in chips)
+Seat 4: 822bc1f1 ($4.43 in chips)
+Seat 5: f18eec72 ($1.98 in chips)
+Seat 6: da1e4ca4 ($2 in chips)
+f18eec72: posts small blind $0.01
+da1e4ca4: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 6916cd33 
+Dealt to Hero [4s 9c]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+6d3704ce: folds
+6916cd33: folds
+Hero: folds
+822bc1f1: raises $0.03 to $0.05
+f18eec72: folds
+da1e4ca4: raises $0.19 to $0.24
+822bc1f1: folds
+Uncalled bet ($0.19) returned to da1e4ca4
+*** SHOWDOWN ***
+da1e4ca4 collected $0.11 from pot
+*** SUMMARY ***
+Total pot $0.11 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: 6d3704ce folded before Flop (didn't bet)
+Seat 2: 6916cd33 folded before Flop (didn't bet)
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 4: 822bc1f1 (button) folded before Flop
+Seat 5: f18eec72 (small blind) folded before Flop
+Seat 6: da1e4ca4 (big blind) collected ($0.11)
+
+
+Poker Hand #HD2710348456: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 09:08:15
+Table 'NLHWhite43' 6-max Seat #3 is the button
+Seat 1: 6d3704ce ($2.47 in chips)
+Seat 2: 6916cd33 ($2.13 in chips)
+Seat 3: Hero ($3.54 in chips)
+Seat 4: 822bc1f1 ($4.44 in chips)
+Seat 5: f18eec72 ($1.97 in chips)
+Seat 6: da1e4ca4 ($2 in chips)
+822bc1f1: posts small blind $0.01
+f18eec72: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 6916cd33 
+Dealt to Hero [Kd 6h]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+da1e4ca4: folds
+6d3704ce: folds
+6916cd33: folds
+Hero: folds
+822bc1f1: folds
+Uncalled bet ($0.01) returned to f18eec72
+*** SHOWDOWN ***
+f18eec72 collected $0.02 from pot
+*** SUMMARY ***
+Total pot $0.02 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: 6d3704ce folded before Flop (didn't bet)
+Seat 2: 6916cd33 folded before Flop (didn't bet)
+Seat 3: Hero (button) folded before Flop (didn't bet)
+Seat 4: 822bc1f1 (small blind) folded before Flop
+Seat 5: f18eec72 (big blind) collected ($0.02)
+Seat 6: da1e4ca4 folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710348349: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 09:07:27
+Table 'NLHWhite43' 6-max Seat #2 is the button
+Seat 1: 6d3704ce ($2.38 in chips)
+Seat 2: 6916cd33 ($2.13 in chips)
+Seat 3: Hero ($3.55 in chips)
+Seat 4: 822bc1f1 ($4.46 in chips)
+Seat 5: f18eec72 ($1.97 in chips)
+Seat 6: da1e4ca4 ($2 in chips)
+Hero: posts small blind $0.01
+822bc1f1: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 6916cd33 
+Dealt to Hero [Qd Td]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+f18eec72: folds
+da1e4ca4: raises $0.04 to $0.06
+6d3704ce: raises $0.12 to $0.18
+6916cd33: folds
+Hero: folds
+822bc1f1: folds
+da1e4ca4: folds
+Uncalled bet ($0.12) returned to 6d3704ce
+*** SHOWDOWN ***
+6d3704ce collected $0.15 from pot
+*** SUMMARY ***
+Total pot $0.15 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: 6d3704ce collected ($0.15)
+Seat 2: 6916cd33 (button) folded before Flop (didn't bet)
+Seat 3: Hero (small blind) folded before Flop
+Seat 4: 822bc1f1 (big blind) folded before Flop
+Seat 5: f18eec72 folded before Flop (didn't bet)
+Seat 6: da1e4ca4 folded before Flop
+
+
+Poker Hand #HD2710348294: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 09:07:03
+Table 'NLHWhite43' 6-max Seat #1 is the button
+Seat 1: 6d3704ce ($2.38 in chips)
+Seat 2: 6916cd33 ($2.14 in chips)
+Seat 3: Hero ($3.54 in chips)
+Seat 4: 822bc1f1 ($4.46 in chips)
+Seat 5: f18eec72 ($1.97 in chips)
+Seat 6: da1e4ca4 ($2 in chips)
+6916cd33: posts small blind $0.01
+Hero: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 6916cd33 
+Dealt to Hero [Qd 3d]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+822bc1f1: folds
+f18eec72: folds
+da1e4ca4: folds
+6d3704ce: folds
+6916cd33: folds
+Uncalled bet ($0.01) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.02 from pot
+*** SUMMARY ***
+Total pot $0.02 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: 6d3704ce (button) folded before Flop (didn't bet)
+Seat 2: 6916cd33 (small blind) folded before Flop
+Seat 3: Hero (big blind) collected ($0.02)
+Seat 4: 822bc1f1 folded before Flop (didn't bet)
+Seat 5: f18eec72 folded before Flop (didn't bet)
+Seat 6: da1e4ca4 folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710348105: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 09:05:44
+Table 'NLHWhite43' 6-max Seat #6 is the button
+Seat 1: 6d3704ce ($2.21 in chips)
+Seat 2: 6916cd33 ($2.2 in chips)
+Seat 3: Hero ($3.54 in chips)
+Seat 4: 822bc1f1 ($4.46 in chips)
+Seat 5: f18eec72 ($1.97 in chips)
+Seat 6: da1e4ca4 ($2 in chips)
+6d3704ce: posts small blind $0.01
+6916cd33: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 6916cd33 
+Dealt to Hero [4s 7c]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+Hero: folds
+822bc1f1: folds
+f18eec72: folds
+da1e4ca4: raises $0.04 to $0.06
+6d3704ce: calls $0.05
+6916cd33: calls $0.04
+*** FLOP *** [Kh 6h Qs]
+6d3704ce: checks
+6916cd33: checks
+da1e4ca4: bets $0.06
+6d3704ce: calls $0.06
+6916cd33: folds
+*** TURN *** [Kh 6h Qs] [9h]
+6d3704ce: checks
+da1e4ca4: checks
+*** RIVER *** [Kh 6h Qs 9h] [9d]
+6d3704ce: checks
+da1e4ca4: checks
+6d3704ce: shows [Qd 8d] (two pair, Queens and Nines)
+da1e4ca4: shows [As 2h] (a pair of Nines)
+*** SHOWDOWN ***
+6d3704ce collected $0.29 from pot
+*** SUMMARY ***
+Total pot $0.3 | Rake $0.01 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [Kh 6h Qs 9h 9d]
+Seat 1: 6d3704ce (small blind) showed [Qd 8d] and won ($0.29) with two pair, Queens and Nines
+Seat 2: 6916cd33 (big blind) folded on the Flop
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 4: 822bc1f1 folded before Flop (didn't bet)
+Seat 5: f18eec72 folded before Flop (didn't bet)
+Seat 6: da1e4ca4 (button) showed [As 2h] and lost with a pair of Nines
+
+
+Poker Hand #HD2710348058: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 09:05:26
+Table 'NLHWhite43' 6-max Seat #5 is the button
+Seat 1: 6d3704ce ($2.23 in chips)
+Seat 2: 6916cd33 ($2.2 in chips)
+Seat 3: Hero ($3.51 in chips)
+Seat 4: 822bc1f1 ($4.46 in chips)
+Seat 5: f18eec72 ($1.97 in chips)
+Seat 6: da1e4ca4 ($2.01 in chips)
+da1e4ca4: posts small blind $0.01
+6d3704ce: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 6916cd33 
+Dealt to Hero [Ts Ah]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+6916cd33: folds
+Hero: raises $0.03 to $0.05
+822bc1f1: folds
+f18eec72: folds
+da1e4ca4: folds
+6d3704ce: folds
+Uncalled bet ($0.03) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.05 from pot
+*** SUMMARY ***
+Total pot $0.05 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: 6d3704ce (big blind) folded before Flop
+Seat 2: 6916cd33 folded before Flop (didn't bet)
+Seat 3: Hero collected ($0.05)
+Seat 4: 822bc1f1 folded before Flop (didn't bet)
+Seat 5: f18eec72 (button) folded before Flop (didn't bet)
+Seat 6: da1e4ca4 (small blind) folded before Flop
+
+
+Poker Hand #HD2710347985: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 09:04:57
+Table 'NLHWhite43' 6-max Seat #4 is the button
+Seat 1: 6d3704ce ($2.23 in chips)
+Seat 2: 6916cd33 ($2.2 in chips)
+Seat 3: Hero ($3.51 in chips)
+Seat 4: 822bc1f1 ($4.54 in chips)
+Seat 5: f18eec72 ($1.88 in chips)
+Seat 6: da1e4ca4 ($2.03 in chips)
+f18eec72: posts small blind $0.01
+da1e4ca4: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 6916cd33 
+Dealt to Hero [Qh 2c]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+6d3704ce: folds
+6916cd33: folds
+Hero: folds
+822bc1f1: raises $0.03 to $0.05
+f18eec72: raises $0.03 to $0.08
+da1e4ca4: folds
+822bc1f1: calls $0.03
+*** FLOP *** [9c Qc Td]
+f18eec72: bets $0.09
+822bc1f1: folds
+Uncalled bet ($0.09) returned to f18eec72
+*** SHOWDOWN ***
+f18eec72 collected $0.17 from pot
+*** SUMMARY ***
+Total pot $0.18 | Rake $0.01 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [9c Qc Td]
+Seat 1: 6d3704ce folded before Flop (didn't bet)
+Seat 2: 6916cd33 folded before Flop (didn't bet)
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 4: 822bc1f1 (button) folded on the Flop
+Seat 5: f18eec72 (small blind) won ($0.17)
+Seat 6: da1e4ca4 (big blind) folded before Flop
+
+
+Poker Hand #HD2710347960: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 09:04:45
+Table 'NLHWhite43' 6-max Seat #3 is the button
+Seat 1: 6d3704ce ($2.23 in chips)
+Seat 2: 6916cd33 ($2.2 in chips)
+Seat 3: Hero ($3.51 in chips)
+Seat 4: 822bc1f1 ($4.55 in chips)
+Seat 5: f18eec72 ($1.87 in chips)
+Seat 6: da1e4ca4 ($2.03 in chips)
+822bc1f1: posts small blind $0.01
+f18eec72: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 6916cd33 
+Dealt to Hero [5h 9d]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+da1e4ca4: folds
+6d3704ce: folds
+6916cd33: folds
+Hero: folds
+822bc1f1: folds
+Uncalled bet ($0.01) returned to f18eec72
+*** SHOWDOWN ***
+f18eec72 collected $0.02 from pot
+*** SUMMARY ***
+Total pot $0.02 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: 6d3704ce folded before Flop (didn't bet)
+Seat 2: 6916cd33 folded before Flop (didn't bet)
+Seat 3: Hero (button) folded before Flop (didn't bet)
+Seat 4: 822bc1f1 (small blind) folded before Flop
+Seat 5: f18eec72 (big blind) collected ($0.02)
+Seat 6: da1e4ca4 folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710347898: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 09:04:17
+Table 'NLHWhite43' 6-max Seat #2 is the button
+Seat 1: 6d3704ce ($2.23 in chips)
+Seat 2: 6916cd33 ($2.2 in chips)
+Seat 3: Hero ($3.52 in chips)
+Seat 4: 822bc1f1 ($4.57 in chips)
+Seat 5: f18eec72 ($1.87 in chips)
+Seat 6: da1e4ca4 ($2 in chips)
+Hero: posts small blind $0.01
+822bc1f1: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 6916cd33 
+Dealt to Hero [7h 5s]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+f18eec72: folds
+da1e4ca4: raises $0.04 to $0.06
+6d3704ce: folds
+6916cd33: folds
+Hero: folds
+822bc1f1: folds
+Uncalled bet ($0.04) returned to da1e4ca4
+*** SHOWDOWN ***
+da1e4ca4 collected $0.05 from pot
+*** SUMMARY ***
+Total pot $0.05 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: 6d3704ce folded before Flop (didn't bet)
+Seat 2: 6916cd33 (button) folded before Flop (didn't bet)
+Seat 3: Hero (small blind) folded before Flop
+Seat 4: 822bc1f1 (big blind) folded before Flop
+Seat 5: f18eec72 folded before Flop (didn't bet)
+Seat 6: da1e4ca4 collected ($0.05)
+
+
+Poker Hand #HD2710347778: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 09:03:25
+Table 'NLHWhite43' 6-max Seat #1 is the button
+Seat 1: 6d3704ce ($2.1 in chips)
+Seat 2: 6916cd33 ($2.21 in chips)
+Seat 3: Hero ($3.54 in chips)
+Seat 4: 822bc1f1 ($4.68 in chips)
+Seat 5: f18eec72 ($1.87 in chips)
+Seat 6: da1e4ca4 ($2 in chips)
+6916cd33: posts small blind $0.01
+Hero: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 6916cd33 
+Dealt to Hero [5s Jd]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+822bc1f1: raises $0.04 to $0.06
+f18eec72: folds
+da1e4ca4: folds
+6d3704ce: calls $0.06
+6916cd33: folds
+Hero: folds
+*** FLOP *** [9c 2d As]
+822bc1f1: bets $0.05
+6d3704ce: calls $0.05
+*** TURN *** [9c 2d As] [Qd]
+822bc1f1: checks
+6d3704ce: bets $0.09
+822bc1f1: folds
+Uncalled bet ($0.09) returned to 6d3704ce
+*** SHOWDOWN ***
+6d3704ce collected $0.24 from pot
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.01 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [9c 2d As Qd]
+Seat 1: 6d3704ce (button) won ($0.24)
+Seat 2: 6916cd33 (small blind) folded before Flop
+Seat 3: Hero (big blind) folded before Flop
+Seat 4: 822bc1f1 folded on the Turn
+Seat 5: f18eec72 folded before Flop (didn't bet)
+Seat 6: da1e4ca4 folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710347722: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 09:03:03
+Table 'NLHWhite43' 6-max Seat #6 is the button
+Seat 1: 6d3704ce ($2.11 in chips)
+Seat 2: 6916cd33 ($2.2 in chips)
+Seat 3: Hero ($3.54 in chips)
+Seat 4: 822bc1f1 ($4.68 in chips)
+Seat 5: f18eec72 ($1.87 in chips)
+Seat 6: da1e4ca4 ($2 in chips)
+6d3704ce: posts small blind $0.01
+6916cd33: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 6916cd33 
+Dealt to Hero [2s 3d]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+Hero: folds
+822bc1f1: folds
+f18eec72: folds
+da1e4ca4: folds
+6d3704ce: folds
+Uncalled bet ($0.01) returned to 6916cd33
+*** SHOWDOWN ***
+6916cd33 collected $0.02 from pot
+*** SUMMARY ***
+Total pot $0.02 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: 6d3704ce (small blind) folded before Flop
+Seat 2: 6916cd33 (big blind) collected ($0.02)
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 4: 822bc1f1 folded before Flop (didn't bet)
+Seat 5: f18eec72 folded before Flop (didn't bet)
+Seat 6: da1e4ca4 (button) folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710347672: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 09:02:39
+Table 'NLHWhite43' 6-max Seat #5 is the button
+Seat 1: 6d3704ce ($2.13 in chips)
+Seat 2: 6916cd33 ($2.2 in chips)
+Seat 3: Hero ($3.51 in chips)
+Seat 4: 822bc1f1 ($4.68 in chips)
+Seat 5: f18eec72 ($1.87 in chips)
+Seat 6: da1e4ca4 ($2 in chips)
+da1e4ca4: posts small blind $0.01
+6d3704ce: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 6916cd33 
+Dealt to Hero [Ac Kc]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+6916cd33: folds
+Hero: raises $0.03 to $0.05
+822bc1f1: folds
+f18eec72: folds
+da1e4ca4: folds
+6d3704ce: folds
+Uncalled bet ($0.03) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.05 from pot
+*** SUMMARY ***
+Total pot $0.05 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: 6d3704ce (big blind) folded before Flop
+Seat 2: 6916cd33 folded before Flop (didn't bet)
+Seat 3: Hero collected ($0.05)
+Seat 4: 822bc1f1 folded before Flop (didn't bet)
+Seat 5: f18eec72 (button) folded before Flop (didn't bet)
+Seat 6: da1e4ca4 (small blind) folded before Flop
+
+
+Poker Hand #HD2710347443: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 09:01:06
+Table 'NLHWhite43' 6-max Seat #4 is the button
+Seat 1: 6d3704ce ($2.13 in chips)
+Seat 2: 6916cd33 ($2 in chips)
+Seat 3: Hero ($3.51 in chips)
+Seat 4: 822bc1f1 ($4.87 in chips)
+Seat 5: f18eec72 ($1.88 in chips)
+Seat 6: da1e4ca4 ($2 in chips)
+f18eec72: posts small blind $0.01
+da1e4ca4: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 6916cd33 
+Dealt to Hero [5d 5h]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+6d3704ce: folds
+6916cd33: raises $0.04 to $0.06
+Hero: folds
+822bc1f1: raises $0.13 to $0.19
+f18eec72: folds
+da1e4ca4: folds
+6916cd33: calls $0.13
+*** FLOP *** [2c 3h 3d]
+6916cd33: checks
+822bc1f1: checks
+*** TURN *** [2c 3h 3d] [Qh]
+6916cd33: checks
+822bc1f1: checks
+*** RIVER *** [2c 3h 3d Qh] [Js]
+6916cd33: bets $0.04
+822bc1f1: folds
+Uncalled bet ($0.04) returned to 6916cd33
+*** SHOWDOWN ***
+6916cd33 collected $0.39 from pot
+*** SUMMARY ***
+Total pot $0.41 | Rake $0.02 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [2c 3h 3d Qh Js]
+Seat 1: 6d3704ce folded before Flop (didn't bet)
+Seat 2: 6916cd33 won ($0.39)
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 4: 822bc1f1 (button) folded on the River
+Seat 5: f18eec72 (small blind) folded before Flop
+Seat 6: da1e4ca4 (big blind) folded before Flop
+
+
+Poker Hand #HD2710347343: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 09:00:28
+Table 'NLHWhite43' 6-max Seat #3 is the button
+Seat 1: 6d3704ce ($2.13 in chips)
+Seat 2: 6916cd33 ($2 in chips)
+Seat 3: Hero ($3.45 in chips)
+Seat 4: 822bc1f1 ($4.88 in chips)
+Seat 5: f18eec72 ($1.93 in chips)
+Seat 6: da1e4ca4 ($2 in chips)
+822bc1f1: posts small blind $0.01
+f18eec72: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 6916cd33 
+Dealt to Hero [Ac Kc]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+da1e4ca4: folds
+6d3704ce: folds
+6916cd33: folds
+Hero: raises $0.03 to $0.05
+822bc1f1: folds
+f18eec72: calls $0.03
+*** FLOP *** [Qc Th 4s]
+f18eec72: checks
+Hero: bets $0.06
+f18eec72: folds
+Uncalled bet ($0.06) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.11 from pot
+*** SUMMARY ***
+Total pot $0.11 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [Qc Th 4s]
+Seat 1: 6d3704ce folded before Flop (didn't bet)
+Seat 2: 6916cd33 folded before Flop (didn't bet)
+Seat 3: Hero (button) won ($0.11)
+Seat 4: 822bc1f1 (small blind) folded before Flop
+Seat 5: f18eec72 (big blind) folded on the Flop
+Seat 6: da1e4ca4 folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710347263: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:59:53
+Table 'NLHWhite43' 6-max Seat #2 is the button
+Seat 1: 6d3704ce ($2.13 in chips)
+Seat 2: 6916cd33 ($2 in chips)
+Seat 3: Hero ($3.4 in chips)
+Seat 4: 822bc1f1 ($4.93 in chips)
+Seat 5: f18eec72 ($1.93 in chips)
+Seat 6: da1e4ca4 ($2 in chips)
+Hero: posts small blind $0.01
+822bc1f1: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 6916cd33 
+Dealt to Hero [Ah Ts]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+f18eec72: folds
+da1e4ca4: folds
+6d3704ce: folds
+6916cd33: folds
+Hero: raises $0.03 to $0.05
+822bc1f1: calls $0.03
+*** FLOP *** [9s Kc 5h]
+Hero: bets $0.06
+822bc1f1: folds
+Uncalled bet ($0.06) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.1 from pot
+*** SUMMARY ***
+Total pot $0.1 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [9s Kc 5h]
+Seat 1: 6d3704ce folded before Flop (didn't bet)
+Seat 2: 6916cd33 (button) folded before Flop (didn't bet)
+Seat 3: Hero (small blind) won ($0.1)
+Seat 4: 822bc1f1 (big blind) folded on the Flop
+Seat 5: f18eec72 folded before Flop (didn't bet)
+Seat 6: da1e4ca4 folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710347184: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:59:20
+Table 'NLHWhite43' 6-max Seat #1 is the button
+Seat 1: 6d3704ce ($2.13 in chips)
+Seat 2: 6916cd33 ($2 in chips)
+Seat 3: Hero ($3.42 in chips)
+Seat 4: 822bc1f1 ($4.84 in chips)
+Seat 5: f18eec72 ($1.99 in chips)
+Seat 6: da1e4ca4 ($2 in chips)
+6916cd33: posts small blind $0.01
+Hero: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 6916cd33 
+Dealt to Hero [6h 5s]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+822bc1f1: raises $0.04 to $0.06
+f18eec72: calls $0.06
+da1e4ca4: folds
+6d3704ce: folds
+6916cd33: folds
+Hero: folds
+*** FLOP *** [2s Td 3d]
+822bc1f1: bets $0.05
+f18eec72: folds
+Uncalled bet ($0.05) returned to 822bc1f1
+*** SHOWDOWN ***
+822bc1f1 collected $0.15 from pot
+*** SUMMARY ***
+Total pot $0.15 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [2s Td 3d]
+Seat 1: 6d3704ce (button) folded before Flop (didn't bet)
+Seat 2: 6916cd33 (small blind) folded before Flop
+Seat 3: Hero (big blind) folded before Flop
+Seat 4: 822bc1f1 won ($0.15)
+Seat 5: f18eec72 folded on the Flop
+Seat 6: da1e4ca4 folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710347072: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:58:34
+Table 'NLHWhite43' 6-max Seat #6 is the button
+Seat 1: 6d3704ce ($2.14 in chips)
+Seat 2: 6916cd33 ($2 in chips)
+Seat 3: Hero ($3.42 in chips)
+Seat 4: 822bc1f1 ($4.84 in chips)
+Seat 5: f18eec72 ($1.94 in chips)
+Seat 6: da1e4ca4 ($2 in chips)
+6d3704ce: posts small blind $0.01
+6916cd33: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 6916cd33 
+Dealt to Hero [Jh 7d]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+Hero: folds
+822bc1f1: folds
+f18eec72: raises $0.02 to $0.04
+da1e4ca4: folds
+6d3704ce: folds
+6916cd33: calls $0.02
+*** FLOP *** [6d As 7c]
+6916cd33: checks
+f18eec72: checks
+*** TURN *** [6d As 7c] [6h]
+6916cd33: checks
+f18eec72: checks
+*** RIVER *** [6d As 7c 6h] [Th]
+6916cd33: checks
+f18eec72: bets $0.06
+6916cd33: folds
+Uncalled bet ($0.06) returned to f18eec72
+*** SHOWDOWN ***
+f18eec72 collected $0.09 from pot
+*** SUMMARY ***
+Total pot $0.09 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [6d As 7c 6h Th]
+Seat 1: 6d3704ce (small blind) folded before Flop
+Seat 2: 6916cd33 (big blind) folded on the River
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 4: 822bc1f1 folded before Flop (didn't bet)
+Seat 5: f18eec72 won ($0.09)
+Seat 6: da1e4ca4 (button) folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710347014: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:58:06
+Table 'NLHWhite43' 6-max Seat #5 is the button
+Seat 1: 6d3704ce ($2.16 in chips)
+Seat 2: 6916cd33 ($2 in chips)
+Seat 3: Hero ($3.42 in chips)
+Seat 4: 822bc1f1 ($4.84 in chips)
+Seat 5: f18eec72 ($1.91 in chips)
+Seat 6: da1e4ca4 ($2 in chips)
+da1e4ca4: posts small blind $0.01
+6d3704ce: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 6916cd33 
+Dealt to Hero [Th 7s]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+6916cd33: folds
+Hero: folds
+822bc1f1: folds
+f18eec72: raises $0.06 to $0.08
+da1e4ca4: folds
+6d3704ce: folds
+Uncalled bet ($0.06) returned to f18eec72
+*** SHOWDOWN ***
+f18eec72 collected $0.05 from pot
+*** SUMMARY ***
+Total pot $0.05 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: 6d3704ce (big blind) folded before Flop
+Seat 2: 6916cd33 folded before Flop (didn't bet)
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 4: 822bc1f1 folded before Flop (didn't bet)
+Seat 5: f18eec72 (button) collected ($0.05)
+Seat 6: da1e4ca4 (small blind) folded before Flop
+
+
+Poker Hand #HD2710346894: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:57:19
+Table 'NLHWhite43' 6-max Seat #4 is the button
+Seat 1: 6d3704ce ($2.16 in chips)
+Seat 2: 6916cd33 ($2 in chips)
+Seat 3: Hero ($3.3 in chips)
+Seat 4: 822bc1f1 ($4.84 in chips)
+Seat 5: f18eec72 ($1.92 in chips)
+Seat 6: da1e4ca4 ($2 in chips)
+f18eec72: posts small blind $0.01
+da1e4ca4: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 6916cd33 
+Dealt to Hero [7h 7s]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+6d3704ce: folds
+6916cd33: raises $0.04 to $0.06
+Hero: calls $0.06
+822bc1f1: folds
+f18eec72: folds
+da1e4ca4: folds
+*** FLOP *** [Kc 6d 2d]
+6916cd33: bets $0.04
+Hero: calls $0.04
+*** TURN *** [Kc 6d 2d] [5d]
+6916cd33: checks
+Hero: checks
+*** RIVER *** [Kc 6d 2d 5d] [Ks]
+6916cd33: checks
+Hero: bets $0.08
+6916cd33: folds
+Uncalled bet ($0.08) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.22 from pot
+*** SUMMARY ***
+Total pot $0.23 | Rake $0.01 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [Kc 6d 2d 5d Ks]
+Seat 1: 6d3704ce folded before Flop (didn't bet)
+Seat 2: 6916cd33 folded on the River
+Seat 3: Hero won ($0.22)
+Seat 4: 822bc1f1 (button) folded before Flop (didn't bet)
+Seat 5: f18eec72 (small blind) folded before Flop
+Seat 6: da1e4ca4 (big blind) folded before Flop
+
+
+Poker Hand #HD2710346766: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:56:31
+Table 'NLHWhite43' 6-max Seat #3 is the button
+Seat 1: 6d3704ce ($2.16 in chips)
+Seat 2: 6916cd33 ($2 in chips)
+Seat 3: Hero ($3.3 in chips)
+Seat 4: 822bc1f1 ($4.85 in chips)
+Seat 5: f18eec72 ($1.77 in chips)
+Seat 6: da1e4ca4 ($2.15 in chips)
+822bc1f1: posts small blind $0.01
+f18eec72: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 6916cd33 
+Dealt to Hero [Qd 5c]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+da1e4ca4: raises $0.04 to $0.06
+6d3704ce: folds
+6916cd33: folds
+Hero: folds
+822bc1f1: folds
+f18eec72: raises $0.1 to $0.16
+da1e4ca4: calls $0.1
+*** FLOP *** [6c Js 8d]
+f18eec72: checks
+da1e4ca4: checks
+*** TURN *** [6c Js 8d] [4s]
+f18eec72: checks
+da1e4ca4: checks
+*** RIVER *** [6c Js 8d 4s] [Qh]
+f18eec72: bets $0.25
+da1e4ca4: folds
+Uncalled bet ($0.25) returned to f18eec72
+*** SHOWDOWN ***
+f18eec72 collected $0.31 from pot
+*** SUMMARY ***
+Total pot $0.33 | Rake $0.02 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [6c Js 8d 4s Qh]
+Seat 1: 6d3704ce folded before Flop (didn't bet)
+Seat 2: 6916cd33 folded before Flop (didn't bet)
+Seat 3: Hero (button) folded before Flop (didn't bet)
+Seat 4: 822bc1f1 (small blind) folded before Flop
+Seat 5: f18eec72 (big blind) showed [8s 8c] and won ($0.31)
+Seat 6: da1e4ca4 folded on the River
+
+
+Poker Hand #HD2710346717: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:56:10
+Table 'NLHWhite43' 6-max Seat #2 is the button
+Seat 1: 6d3704ce ($2.16 in chips)
+Seat 2: 6916cd33 ($2 in chips)
+Seat 3: Hero ($3.31 in chips)
+Seat 4: 822bc1f1 ($4.87 in chips)
+Seat 5: f18eec72 ($1.74 in chips)
+Seat 6: da1e4ca4 ($2.15 in chips)
+Hero: posts small blind $0.01
+822bc1f1: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 6916cd33 
+Dealt to Hero [4d 3d]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+f18eec72: raises $0.06 to $0.08
+da1e4ca4: folds
+6d3704ce: folds
+6916cd33: folds
+Hero: folds
+822bc1f1: folds
+Uncalled bet ($0.06) returned to f18eec72
+*** SHOWDOWN ***
+f18eec72 collected $0.05 from pot
+*** SUMMARY ***
+Total pot $0.05 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: 6d3704ce folded before Flop (didn't bet)
+Seat 2: 6916cd33 (button) folded before Flop (didn't bet)
+Seat 3: Hero (small blind) folded before Flop
+Seat 4: 822bc1f1 (big blind) folded before Flop
+Seat 5: f18eec72 collected ($0.05)
+Seat 6: da1e4ca4 folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710346486: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:54:37
+Table 'NLHWhite43' 6-max Seat #1 is the button
+Seat 1: 6d3704ce ($2.16 in chips)
+Seat 2: 6916cd33 ($2 in chips)
+Seat 3: Hero ($3.33 in chips)
+Seat 4: 822bc1f1 ($4.87 in chips)
+Seat 5: f18eec72 ($1.26 in chips)
+Seat 6: da1e4ca4 ($2.15 in chips)
+6916cd33: posts small blind $0.01
+Hero: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 6916cd33 
+Dealt to Hero [9c Td]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+822bc1f1: folds
+f18eec72: raises $0.04 to $0.06
+da1e4ca4: folds
+6d3704ce: folds
+6916cd33: raises $0.18 to $0.24
+Hero: folds
+f18eec72: calls $0.18
+*** FLOP *** [6c As Jc]
+6916cd33: checks
+f18eec72: bets $0.08
+6916cd33: calls $0.08
+*** TURN *** [6c As Jc] [7c]
+6916cd33: checks
+f18eec72: bets $0.22
+6916cd33: calls $0.22
+*** RIVER *** [6c As Jc 7c] [8h]
+6916cd33: checks
+f18eec72: bets $0.37
+6916cd33: folds
+Uncalled bet ($0.37) returned to f18eec72
+*** SHOWDOWN ***
+f18eec72 collected $1.02 from pot
+*** SUMMARY ***
+Total pot $1.1 | Rake $0.06 | Jackpot $0.02 | Bingo $0 | Fortune $0 | Tax $0
+Board [6c As Jc 7c 8h]
+Seat 1: 6d3704ce (button) folded before Flop (didn't bet)
+Seat 2: 6916cd33 (small blind) folded on the River
+Seat 3: Hero (big blind) folded before Flop
+Seat 4: 822bc1f1 folded before Flop (didn't bet)
+Seat 5: f18eec72 won ($1.02)
+Seat 6: da1e4ca4 folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710346414: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:54:12
+Table 'NLHWhite43' 6-max Seat #6 is the button
+Seat 1: 6d3704ce ($2.17 in chips)
+Seat 2: 6916cd33 ($2 in chips)
+Seat 3: Hero ($3.33 in chips)
+Seat 4: 822bc1f1 ($4.87 in chips)
+Seat 5: f18eec72 ($1.23 in chips)
+Seat 6: da1e4ca4 ($2.15 in chips)
+6d3704ce: posts small blind $0.01
+6916cd33: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 6916cd33 
+Dealt to Hero [6d Qc]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+Hero: folds
+822bc1f1: folds
+f18eec72: raises $0.04 to $0.06
+da1e4ca4: folds
+6d3704ce: folds
+6916cd33: folds
+Uncalled bet ($0.04) returned to f18eec72
+*** SHOWDOWN ***
+f18eec72 collected $0.05 from pot
+*** SUMMARY ***
+Total pot $0.05 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: 6d3704ce (small blind) folded before Flop
+Seat 2: 6916cd33 (big blind) folded before Flop
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 4: 822bc1f1 folded before Flop (didn't bet)
+Seat 5: f18eec72 collected ($0.05)
+Seat 6: da1e4ca4 (button) folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710346365: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:53:49
+Table 'NLHWhite43' 6-max Seat #5 is the button
+Seat 1: 6d3704ce ($2.19 in chips)
+Seat 3: Hero ($3.33 in chips)
+Seat 4: 822bc1f1 ($4.84 in chips)
+Seat 5: f18eec72 ($1.23 in chips)
+Seat 6: da1e4ca4 ($2.16 in chips)
+da1e4ca4: posts small blind $0.01
+6d3704ce: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to Hero [5s 6h]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+Hero: folds
+822bc1f1: raises $0.03 to $0.05
+f18eec72: folds
+da1e4ca4: folds
+6d3704ce: folds
+Uncalled bet ($0.03) returned to 822bc1f1
+*** SHOWDOWN ***
+822bc1f1 collected $0.05 from pot
+*** SUMMARY ***
+Total pot $0.05 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: 6d3704ce (big blind) folded before Flop
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 4: 822bc1f1 collected ($0.05)
+Seat 5: f18eec72 (button) folded before Flop (didn't bet)
+Seat 6: da1e4ca4 (small blind) folded before Flop
+
+
+Poker Hand #HD2710346156: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:52:15
+Table 'NLHWhite43' 6-max Seat #4 is the button
+Seat 1: 6d3704ce ($2.19 in chips)
+Seat 2: e9ea4411 ($1.79 in chips)
+Seat 3: Hero ($3.33 in chips)
+Seat 4: 822bc1f1 ($3.15 in chips)
+Seat 5: f18eec72 ($1.31 in chips)
+Seat 6: da1e4ca4 ($2.18 in chips)
+f18eec72: posts small blind $0.01
+da1e4ca4: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to e9ea4411 
+Dealt to Hero [Qc 5c]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+6d3704ce: folds
+e9ea4411: raises $0.06 to $0.08
+Hero: folds
+822bc1f1: calls $0.08
+f18eec72: calls $0.07
+da1e4ca4: folds
+*** FLOP *** [8h 8d As]
+f18eec72: checks
+e9ea4411: bets $0.13
+822bc1f1: raises $0.17 to $0.3
+f18eec72: folds
+e9ea4411: calls $0.17
+*** TURN *** [8h 8d As] [Js]
+e9ea4411: checks
+822bc1f1: bets $0.45
+e9ea4411: raises $0.96 to $1.41 and is all-in
+822bc1f1: calls $0.96
+e9ea4411: shows [Qh Ad] (two pair, Aces and Eights)
+822bc1f1: shows [9c 8c] (three of a kind, Eights)
+*** RIVER *** [8h 8d As Js] [Th]
+*** SHOWDOWN ***
+822bc1f1 collected $3.48 from pot
+*** SUMMARY ***
+Total pot $3.68 | Rake $0.18 | Jackpot $0.02 | Bingo $0 | Fortune $0 | Tax $0
+Board [8h 8d As Js Th]
+Seat 1: 6d3704ce folded before Flop (didn't bet)
+Seat 2: e9ea4411 showed [Qh Ad] and lost with two pair, Aces and Eights
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 4: 822bc1f1 (button) showed [9c 8c] and won ($3.48) with three of a kind, Eights
+Seat 5: f18eec72 (small blind) folded on the Flop
+Seat 6: da1e4ca4 (big blind) folded before Flop
+
+
+Poker Hand #HD2710346100: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:51:51
+Table 'NLHWhite43' 6-max Seat #3 is the button
+Seat 1: 6d3704ce ($2.19 in chips)
+Seat 2: e9ea4411 ($1.79 in chips)
+Seat 3: Hero ($3.33 in chips)
+Seat 4: 822bc1f1 ($3.16 in chips)
+Seat 5: f18eec72 ($1.3 in chips)
+Seat 6: da1e4ca4 ($2.18 in chips)
+822bc1f1: posts small blind $0.01
+f18eec72: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to e9ea4411 
+Dealt to Hero [4c 8d]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+da1e4ca4: folds
+6d3704ce: folds
+e9ea4411: folds
+Hero: folds
+822bc1f1: folds
+Uncalled bet ($0.01) returned to f18eec72
+*** SHOWDOWN ***
+f18eec72 collected $0.02 from pot
+*** SUMMARY ***
+Total pot $0.02 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: 6d3704ce folded before Flop (didn't bet)
+Seat 2: e9ea4411 folded before Flop (didn't bet)
+Seat 3: Hero (button) folded before Flop (didn't bet)
+Seat 4: 822bc1f1 (small blind) folded before Flop
+Seat 5: f18eec72 (big blind) collected ($0.02)
+Seat 6: da1e4ca4 folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710346070: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:51:37
+Table 'NLHWhite43' 6-max Seat #2 is the button
+Seat 1: 6d3704ce ($2.19 in chips)
+Seat 2: e9ea4411 ($1.79 in chips)
+Seat 3: Hero ($3.34 in chips)
+Seat 4: 822bc1f1 ($3.18 in chips)
+Seat 5: f18eec72 ($1.27 in chips)
+Seat 6: da1e4ca4 ($2.18 in chips)
+Hero: posts small blind $0.01
+822bc1f1: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to e9ea4411 
+Dealt to Hero [6h 5d]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+f18eec72: raises $0.02 to $0.04
+da1e4ca4: folds
+6d3704ce: folds
+e9ea4411: folds
+Hero: folds
+822bc1f1: folds
+Uncalled bet ($0.02) returned to f18eec72
+*** SHOWDOWN ***
+f18eec72 collected $0.05 from pot
+*** SUMMARY ***
+Total pot $0.05 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: 6d3704ce folded before Flop (didn't bet)
+Seat 2: e9ea4411 (button) folded before Flop (didn't bet)
+Seat 3: Hero (small blind) folded before Flop
+Seat 4: 822bc1f1 (big blind) folded before Flop
+Seat 5: f18eec72 collected ($0.05)
+Seat 6: da1e4ca4 folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710346004: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:51:07
+Table 'NLHWhite43' 6-max Seat #1 is the button
+Seat 1: 6d3704ce ($2.19 in chips)
+Seat 2: e9ea4411 ($1.77 in chips)
+Seat 3: Hero ($3.36 in chips)
+Seat 4: 822bc1f1 ($3.18 in chips)
+Seat 5: f18eec72 ($1.27 in chips)
+Seat 6: da1e4ca4 ($2.18 in chips)
+e9ea4411: posts small blind $0.01
+Hero: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to e9ea4411 
+Dealt to Hero [Td 8h]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+822bc1f1: folds
+f18eec72: folds
+da1e4ca4: folds
+6d3704ce: folds
+e9ea4411: raises $0.06 to $0.08
+Hero: folds
+Uncalled bet ($0.06) returned to e9ea4411
+*** SHOWDOWN ***
+e9ea4411 collected $0.04 from pot
+*** SUMMARY ***
+Total pot $0.04 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: 6d3704ce (button) folded before Flop (didn't bet)
+Seat 2: e9ea4411 (small blind) collected ($0.04)
+Seat 3: Hero (big blind) folded before Flop
+Seat 4: 822bc1f1 folded before Flop (didn't bet)
+Seat 5: f18eec72 folded before Flop (didn't bet)
+Seat 6: da1e4ca4 folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710345970: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:50:53
+Table 'NLHWhite43' 6-max Seat #6 is the button
+Seat 1: 6d3704ce ($2.2 in chips)
+Seat 2: e9ea4411 ($1.76 in chips)
+Seat 3: Hero ($3.36 in chips)
+Seat 4: 822bc1f1 ($3.18 in chips)
+Seat 5: f18eec72 ($1.27 in chips)
+Seat 6: da1e4ca4 ($2.18 in chips)
+6d3704ce: posts small blind $0.01
+e9ea4411: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to e9ea4411 
+Dealt to Hero [Ts 9h]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+Hero: folds
+822bc1f1: folds
+f18eec72: folds
+da1e4ca4: folds
+6d3704ce: folds
+Uncalled bet ($0.01) returned to e9ea4411
+*** SHOWDOWN ***
+e9ea4411 collected $0.02 from pot
+*** SUMMARY ***
+Total pot $0.02 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: 6d3704ce (small blind) folded before Flop
+Seat 2: e9ea4411 (big blind) collected ($0.02)
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 4: 822bc1f1 folded before Flop (didn't bet)
+Seat 5: f18eec72 folded before Flop (didn't bet)
+Seat 6: da1e4ca4 (button) folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710345837: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:49:50
+Table 'NLHWhite43' 6-max Seat #5 is the button
+Seat 1: 6d3704ce ($2.22 in chips)
+Seat 2: e9ea4411 ($1.76 in chips)
+Seat 3: Hero ($3.24 in chips)
+Seat 4: 822bc1f1 ($3.23 in chips)
+Seat 5: f18eec72 ($1.27 in chips)
+Seat 6: da1e4ca4 ($2.23 in chips)
+da1e4ca4: posts small blind $0.01
+6d3704ce: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to e9ea4411 
+Dealt to Hero [As Ad]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+e9ea4411: folds
+Hero: raises $0.03 to $0.05
+822bc1f1: calls $0.05
+f18eec72: folds
+da1e4ca4: calls $0.04
+6d3704ce: folds
+*** FLOP *** [5h Jh 9s]
+da1e4ca4: checks
+Hero: bets $0.13
+822bc1f1: folds
+da1e4ca4: folds
+Uncalled bet ($0.13) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.17 from pot
+*** SUMMARY ***
+Total pot $0.17 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [5h Jh 9s]
+Seat 1: 6d3704ce (big blind) folded before Flop
+Seat 2: e9ea4411 folded before Flop (didn't bet)
+Seat 3: Hero won ($0.17)
+Seat 4: 822bc1f1 folded on the Flop
+Seat 5: f18eec72 (button) folded before Flop (didn't bet)
+Seat 6: da1e4ca4 (small blind) folded on the Flop
+
+
+Poker Hand #HD2710345787: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:49:32
+Table 'NLHWhite43' 6-max Seat #4 is the button
+Seat 1: 6d3704ce ($2.22 in chips)
+Seat 2: e9ea4411 ($1.73 in chips)
+Seat 3: Hero ($3.24 in chips)
+Seat 4: 822bc1f1 ($3.23 in chips)
+Seat 5: f18eec72 ($1.28 in chips)
+Seat 6: da1e4ca4 ($2.25 in chips)
+f18eec72: posts small blind $0.01
+da1e4ca4: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to e9ea4411 
+Dealt to Hero [9s 8d]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+6d3704ce: folds
+e9ea4411: raises $0.02 to $0.04
+Hero: folds
+822bc1f1: folds
+f18eec72: folds
+da1e4ca4: folds
+Uncalled bet ($0.02) returned to e9ea4411
+*** SHOWDOWN ***
+e9ea4411 collected $0.05 from pot
+*** SUMMARY ***
+Total pot $0.05 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: 6d3704ce folded before Flop (didn't bet)
+Seat 2: e9ea4411 collected ($0.05)
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 4: 822bc1f1 (button) folded before Flop (didn't bet)
+Seat 5: f18eec72 (small blind) folded before Flop
+Seat 6: da1e4ca4 (big blind) folded before Flop
+
+
+Poker Hand #HD2710345709: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:49:01
+Table 'NLHWhite43' 6-max Seat #3 is the button
+Seat 1: 6d3704ce ($2.22 in chips)
+Seat 2: e9ea4411 ($1.73 in chips)
+Seat 3: Hero ($3.21 in chips)
+Seat 4: 822bc1f1 ($3.24 in chips)
+Seat 5: f18eec72 ($1.3 in chips)
+Seat 6: da1e4ca4 ($2.25 in chips)
+822bc1f1: posts small blind $0.01
+f18eec72: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to e9ea4411 
+Dealt to Hero [3s Ah]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+da1e4ca4: folds
+6d3704ce: folds
+e9ea4411: folds
+Hero: raises $0.03 to $0.05
+822bc1f1: folds
+f18eec72: folds
+Uncalled bet ($0.03) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.05 from pot
+*** SUMMARY ***
+Total pot $0.05 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: 6d3704ce folded before Flop (didn't bet)
+Seat 2: e9ea4411 folded before Flop (didn't bet)
+Seat 3: Hero (button) collected ($0.05)
+Seat 4: 822bc1f1 (small blind) folded before Flop
+Seat 5: f18eec72 (big blind) folded before Flop
+Seat 6: da1e4ca4 folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710255591: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:48:10
+Table 'NLHWhite43' 6-max Seat #2 is the button
+Seat 1: 6d3704ce ($2.22 in chips)
+Seat 2: e9ea4411 ($1.97 in chips)
+Seat 3: Hero ($3.22 in chips)
+Seat 4: 822bc1f1 ($3.26 in chips)
+Seat 5: f18eec72 ($1.3 in chips)
+Seat 6: da1e4ca4 ($2 in chips)
+Hero: posts small blind $0.01
+822bc1f1: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to e9ea4411 
+Dealt to Hero [4h Jd]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+f18eec72: folds
+da1e4ca4: raises $0.04 to $0.06
+6d3704ce: folds
+e9ea4411: calls $0.06
+Hero: folds
+822bc1f1: folds
+*** FLOP *** [2h Kc 7d]
+da1e4ca4: bets $0.05
+e9ea4411: raises $0.13 to $0.18
+da1e4ca4: calls $0.13
+*** TURN *** [2h Kc 7d] [Th]
+da1e4ca4: checks
+e9ea4411: checks
+*** RIVER *** [2h Kc 7d Th] [Kh]
+da1e4ca4: bets $0.39
+e9ea4411: folds
+Uncalled bet ($0.39) returned to da1e4ca4
+*** SHOWDOWN ***
+da1e4ca4 collected $0.49 from pot
+*** SUMMARY ***
+Total pot $0.51 | Rake $0.02 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [2h Kc 7d Th Kh]
+Seat 1: 6d3704ce folded before Flop (didn't bet)
+Seat 2: e9ea4411 (button) folded on the River
+Seat 3: Hero (small blind) folded before Flop
+Seat 4: 822bc1f1 (big blind) folded before Flop
+Seat 5: f18eec72 folded before Flop (didn't bet)
+Seat 6: da1e4ca4 won ($0.49)
+
+
+Poker Hand #HD2710255534: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:47:46
+Table 'NLHWhite43' 6-max Seat #1 is the button
+Seat 1: 6d3704ce ($2.22 in chips)
+Seat 2: e9ea4411 ($1.98 in chips)
+Seat 3: Hero ($3.24 in chips)
+Seat 4: 822bc1f1 ($3.23 in chips)
+Seat 5: f18eec72 ($1.3 in chips)
+Seat 6: da1e4ca4 ($2 in chips)
+e9ea4411: posts small blind $0.01
+Hero: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to e9ea4411 
+Dealt to Hero [Kc 4c]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+822bc1f1: raises $0.04 to $0.06
+f18eec72: folds
+da1e4ca4: folds
+6d3704ce: folds
+e9ea4411: folds
+Hero: folds
+Uncalled bet ($0.04) returned to 822bc1f1
+*** SHOWDOWN ***
+822bc1f1 collected $0.05 from pot
+*** SUMMARY ***
+Total pot $0.05 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: 6d3704ce (button) folded before Flop (didn't bet)
+Seat 2: e9ea4411 (small blind) folded before Flop
+Seat 3: Hero (big blind) folded before Flop
+Seat 4: 822bc1f1 collected ($0.05)
+Seat 5: f18eec72 folded before Flop (didn't bet)
+Seat 6: da1e4ca4 folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710255477: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:47:20
+Table 'NLHWhite43' 6-max Seat #6 is the button
+Seat 1: 6d3704ce ($2.2 in chips)
+Seat 2: e9ea4411 ($2 in chips)
+Seat 3: Hero ($3.24 in chips)
+Seat 4: 822bc1f1 ($3.23 in chips)
+Seat 5: f18eec72 ($1.3 in chips)
+Seat 6: da1e4ca4 ($2 in chips)
+6d3704ce: posts small blind $0.01
+e9ea4411: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to e9ea4411 
+Dealt to Hero [3d As]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+Hero: folds
+822bc1f1: folds
+f18eec72: folds
+da1e4ca4: folds
+6d3704ce: raises $0.04 to $0.06
+e9ea4411: folds
+Uncalled bet ($0.04) returned to 6d3704ce
+*** SHOWDOWN ***
+6d3704ce collected $0.04 from pot
+*** SUMMARY ***
+Total pot $0.04 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: 6d3704ce (small blind) collected ($0.04)
+Seat 2: e9ea4411 (big blind) folded before Flop
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 4: 822bc1f1 folded before Flop (didn't bet)
+Seat 5: f18eec72 folded before Flop (didn't bet)
+Seat 6: da1e4ca4 (button) folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710255438: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:47:05
+Table 'NLHWhite43' 6-max Seat #5 is the button
+Seat 1: 6d3704ce ($2.22 in chips)
+Seat 3: Hero ($3.24 in chips)
+Seat 4: 822bc1f1 ($3.23 in chips)
+Seat 5: f18eec72 ($1.27 in chips)
+Seat 6: da1e4ca4 ($2 in chips)
+da1e4ca4: posts small blind $0.01
+6d3704ce: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to Hero [2h 6c]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+Hero: folds
+822bc1f1: folds
+f18eec72: raises $0.02 to $0.04
+da1e4ca4: folds
+6d3704ce: folds
+Uncalled bet ($0.02) returned to f18eec72
+*** SHOWDOWN ***
+f18eec72 collected $0.05 from pot
+*** SUMMARY ***
+Total pot $0.05 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: 6d3704ce (big blind) folded before Flop
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 4: 822bc1f1 folded before Flop (didn't bet)
+Seat 5: f18eec72 (button) collected ($0.05)
+Seat 6: da1e4ca4 (small blind) folded before Flop
+
+
+Poker Hand #HD2710255324: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:46:19
+Table 'NLHWhite43' 6-max Seat #4 is the button
+Seat 1: 6d3704ce ($2.22 in chips)
+Seat 3: Hero ($3.24 in chips)
+Seat 4: 822bc1f1 ($3.16 in chips)
+Seat 5: f18eec72 ($1.32 in chips)
+Seat 6: da1e4ca4 ($2 in chips)
+f18eec72: posts small blind $0.01
+da1e4ca4: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to Hero [7c Jh]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to da1e4ca4 
+6d3704ce: folds
+Hero: folds
+822bc1f1: raises $0.03 to $0.05
+f18eec72: calls $0.04
+da1e4ca4: folds
+*** FLOP *** [2h 6h 6c]
+f18eec72: checks
+822bc1f1: bets $0.06
+f18eec72: folds
+Uncalled bet ($0.06) returned to 822bc1f1
+*** SHOWDOWN ***
+822bc1f1 collected $0.12 from pot
+*** SUMMARY ***
+Total pot $0.12 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [2h 6h 6c]
+Seat 1: 6d3704ce folded before Flop (didn't bet)
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 4: 822bc1f1 (button) won ($0.12)
+Seat 5: f18eec72 (small blind) folded on the Flop
+Seat 6: da1e4ca4 (big blind) folded before Flop
+
+
+Poker Hand #HD2710255303: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:46:07
+Table 'NLHWhite43' 6-max Seat #3 is the button
+Seat 1: 6d3704ce ($2.22 in chips)
+Seat 3: Hero ($3.24 in chips)
+Seat 4: 822bc1f1 ($3.17 in chips)
+Seat 5: f18eec72 ($1.31 in chips)
+822bc1f1: posts small blind $0.01
+f18eec72: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to Hero [8h 3h]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+6d3704ce: folds
+Hero: folds
+822bc1f1: folds
+Uncalled bet ($0.01) returned to f18eec72
+*** SHOWDOWN ***
+f18eec72 collected $0.02 from pot
+*** SUMMARY ***
+Total pot $0.02 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: 6d3704ce folded before Flop (didn't bet)
+Seat 3: Hero (button) folded before Flop (didn't bet)
+Seat 4: 822bc1f1 (small blind) folded before Flop
+Seat 5: f18eec72 (big blind) collected ($0.02)
+
+
+Poker Hand #HD2710255241: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:45:43
+Table 'NLHWhite43' 6-max Seat #1 is the button
+Seat 1: 6d3704ce ($2.19 in chips)
+Seat 3: Hero ($3.25 in chips)
+Seat 4: 822bc1f1 ($3.19 in chips)
+Seat 5: f18eec72 ($1.31 in chips)
+Hero: posts small blind $0.01
+822bc1f1: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to Hero [Ac 4d]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+f18eec72: folds
+6d3704ce: raises $0.04 to $0.06
+Hero: folds
+822bc1f1: folds
+Uncalled bet ($0.04) returned to 6d3704ce
+*** SHOWDOWN ***
+6d3704ce collected $0.05 from pot
+*** SUMMARY ***
+Total pot $0.05 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: 6d3704ce (button) collected ($0.05)
+Seat 3: Hero (small blind) folded before Flop
+Seat 4: 822bc1f1 (big blind) folded before Flop
+Seat 5: f18eec72 folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710255151: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:45:01
+Table 'NLHWhite43' 6-max Seat #5 is the button
+Seat 1: 6d3704ce ($2.23 in chips)
+Seat 2: 1a9c8e6a ($2.42 in chips)
+Seat 3: Hero ($3.25 in chips)
+Seat 4: 822bc1f1 ($3.19 in chips)
+Seat 5: f18eec72 ($1.25 in chips)
+6d3704ce: posts small blind $0.01
+1a9c8e6a: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 1a9c8e6a 
+Dealt to Hero [Kc 2c]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Hero: folds
+822bc1f1: folds
+f18eec72: raises $0.02 to $0.04
+6d3704ce: calls $0.03
+1a9c8e6a: folds
+*** FLOP *** [9c 5c 5h]
+6d3704ce: checks
+f18eec72: checks
+*** TURN *** [9c 5c 5h] [Qd]
+6d3704ce: checks
+f18eec72: bets $0.05
+6d3704ce: folds
+Uncalled bet ($0.05) returned to f18eec72
+*** SHOWDOWN ***
+f18eec72 collected $0.1 from pot
+*** SUMMARY ***
+Total pot $0.1 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [9c 5c 5h Qd]
+Seat 1: 6d3704ce (small blind) folded on the Turn
+Seat 2: 1a9c8e6a (big blind) folded before Flop
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 4: 822bc1f1 folded before Flop (didn't bet)
+Seat 5: f18eec72 (button) won ($0.1)
+
+
+Poker Hand #HD2710254986: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:43:59
+Table 'NLHWhite43' 6-max Seat #4 is the button
+Seat 1: 6d3704ce ($2.25 in chips)
+Seat 2: 1a9c8e6a ($2.47 in chips)
+Seat 3: Hero ($3.25 in chips)
+Seat 4: 822bc1f1 ($3.35 in chips)
+Seat 5: f18eec72 ($1.04 in chips)
+f18eec72: posts small blind $0.01
+6d3704ce: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 1a9c8e6a 
+Dealt to Hero [8d 7s]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+1a9c8e6a: raises $0.03 to $0.05
+Hero: folds
+822bc1f1: raises $0.11 to $0.16
+f18eec72: calls $0.15
+6d3704ce: folds
+1a9c8e6a: folds
+*** FLOP *** [2d 6c 2h]
+f18eec72: checks
+822bc1f1: checks
+*** TURN *** [2d 6c 2h] [3s]
+f18eec72: checks
+822bc1f1: checks
+*** RIVER *** [2d 6c 2h 3s] [Ks]
+f18eec72: bets $0.2
+822bc1f1: folds
+Uncalled bet ($0.2) returned to f18eec72
+*** SHOWDOWN ***
+f18eec72 collected $0.37 from pot
+*** SUMMARY ***
+Total pot $0.39 | Rake $0.02 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [2d 6c 2h 3s Ks]
+Seat 1: 6d3704ce (big blind) folded before Flop
+Seat 2: 1a9c8e6a folded before Flop
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 4: 822bc1f1 (button) folded on the River
+Seat 5: f18eec72 (small blind) won ($0.37)
+
+
+Poker Hand #HD2710254835: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:42:49
+Table 'NLHWhite43' 6-max Seat #3 is the button
+Seat 1: 6d3704ce ($2.25 in chips)
+Seat 2: 1a9c8e6a ($2.47 in chips)
+Seat 3: Hero ($2.65 in chips)
+Seat 4: 822bc1f1 ($3.36 in chips)
+Seat 5: f18eec72 ($1.09 in chips)
+Seat 6: 79e8aa95 ($0.99 in chips)
+822bc1f1: posts small blind $0.01
+f18eec72: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 1a9c8e6a 
+Dealt to Hero [8s Ks]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to 79e8aa95 
+79e8aa95: raises $0.03 to $0.05
+6d3704ce: folds
+1a9c8e6a: folds
+Hero: calls $0.05
+822bc1f1: folds
+f18eec72: calls $0.03
+*** FLOP *** [4s Qs 3s]
+f18eec72: checks
+79e8aa95: bets $0.08
+Hero: raises $0.2 to $0.28
+f18eec72: folds
+79e8aa95: raises $0.66 to $0.94 and is all-in
+Hero: calls $0.66
+79e8aa95: shows [As 7d] (Ace high)
+Hero: shows [8s Ks] (a flush King high)
+*** TURN *** [4s Qs 3s] [5h]
+Hero: Chooses to EV Cashout
+*** RIVER *** [4s Qs 3s 5h] [Qc]
+Hero: Pays Cashout Risk ($0.33)
+*** SHOWDOWN ***
+Hero collected $1.92 from pot
+*** SUMMARY ***
+Total pot $2.04 | Rake $0.1 | Jackpot $0.02 | Bingo $0 | Fortune $0 | Tax $0
+Board [4s Qs 3s 5h Qc]
+Seat 1: 6d3704ce folded before Flop (didn't bet)
+Seat 2: 1a9c8e6a folded before Flop (didn't bet)
+Seat 3: Hero (button) showed [8s Ks] and won ($1.92) with a flush King high, Cashout Risk ($0.33)
+Seat 4: 822bc1f1 (small blind) folded before Flop
+Seat 5: f18eec72 (big blind) folded on the Flop
+Seat 6: 79e8aa95 showed [As 7d] and lost with a pair of Queens
+
+
+Poker Hand #HD2710254755: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:42:18
+Table 'NLHWhite43' 6-max Seat #2 is the button
+Seat 1: 6d3704ce ($2.25 in chips)
+Seat 2: 1a9c8e6a ($2.47 in chips)
+Seat 3: Hero ($2.66 in chips)
+Seat 4: 822bc1f1 ($3.38 in chips)
+Seat 5: f18eec72 ($1 in chips)
+Seat 6: 79e8aa95 ($1.05 in chips)
+Hero: posts small blind $0.01
+822bc1f1: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 1a9c8e6a 
+Dealt to Hero [Ks 3h]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to 79e8aa95 
+f18eec72: raises $0.04 to $0.06
+79e8aa95: calls $0.06
+6d3704ce: folds
+1a9c8e6a: folds
+Hero: folds
+822bc1f1: folds
+*** FLOP *** [Kh Kd 7c]
+f18eec72: bets $0.08
+79e8aa95: folds
+Uncalled bet ($0.08) returned to f18eec72
+*** SHOWDOWN ***
+f18eec72 collected $0.15 from pot
+*** SUMMARY ***
+Total pot $0.15 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [Kh Kd 7c]
+Seat 1: 6d3704ce folded before Flop (didn't bet)
+Seat 2: 1a9c8e6a (button) folded before Flop (didn't bet)
+Seat 3: Hero (small blind) folded before Flop
+Seat 4: 822bc1f1 (big blind) folded before Flop
+Seat 5: f18eec72 won ($0.15)
+Seat 6: 79e8aa95 folded on the Flop
+
+
+Poker Hand #HD2710254603: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:41:11
+Table 'NLHWhite43' 6-max Seat #1 is the button
+Seat 1: 6d3704ce ($2.25 in chips)
+Seat 2: 1a9c8e6a ($2.48 in chips)
+Seat 3: Hero ($2.87 in chips)
+Seat 4: 822bc1f1 ($3.38 in chips)
+Seat 5: f18eec72 ($1 in chips)
+Seat 6: 79e8aa95 ($0.85 in chips)
+1a9c8e6a: posts small blind $0.01
+Hero: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 1a9c8e6a 
+Dealt to Hero [Kh 8h]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to 79e8aa95 
+822bc1f1: folds
+f18eec72: folds
+79e8aa95: calls $0.02
+6d3704ce: folds
+1a9c8e6a: folds
+Hero: raises $0.04 to $0.06
+79e8aa95: calls $0.04
+*** FLOP *** [4d 3s Kc]
+Hero: bets $0.04
+79e8aa95: calls $0.04
+*** TURN *** [4d 3s Kc] [9d]
+Hero: bets $0.11
+79e8aa95: raises $0.33 to $0.44
+Hero: folds
+Uncalled bet ($0.33) returned to 79e8aa95
+*** SHOWDOWN ***
+79e8aa95 collected $0.41 from pot
+*** SUMMARY ***
+Total pot $0.43 | Rake $0.02 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [4d 3s Kc 9d]
+Seat 1: 6d3704ce (button) folded before Flop (didn't bet)
+Seat 2: 1a9c8e6a (small blind) folded before Flop
+Seat 3: Hero (big blind) folded on the Turn
+Seat 4: 822bc1f1 folded before Flop (didn't bet)
+Seat 5: f18eec72 folded before Flop (didn't bet)
+Seat 6: 79e8aa95 won ($0.41)
+
+
+Poker Hand #HD2710254502: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:40:35
+Table 'NLHWhite43' 6-max Seat #6 is the button
+Seat 1: 6d3704ce ($2.26 in chips)
+Seat 2: 1a9c8e6a ($2 in chips)
+Seat 3: Hero ($2.87 in chips)
+Seat 4: 822bc1f1 ($3.38 in chips)
+Seat 5: f18eec72 ($1.45 in chips)
+Seat 6: 79e8aa95 ($0.93 in chips)
+6d3704ce: posts small blind $0.01
+1a9c8e6a: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 1a9c8e6a 
+Dealt to Hero [Qh 9c]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to 79e8aa95 
+Hero: folds
+822bc1f1: folds
+f18eec72: raises $0.06 to $0.08
+79e8aa95: calls $0.08
+6d3704ce: folds
+1a9c8e6a: raises $0.37 to $0.45
+f18eec72: calls $0.37
+79e8aa95: folds
+*** FLOP *** [3h Kh Ad]
+1a9c8e6a: bets $0.88
+f18eec72: folds
+Uncalled bet ($0.88) returned to 1a9c8e6a
+*** SHOWDOWN ***
+1a9c8e6a collected $0.93 from pot
+*** SUMMARY ***
+Total pot $0.99 | Rake $0.04 | Jackpot $0.02 | Bingo $0 | Fortune $0 | Tax $0
+Board [3h Kh Ad]
+Seat 1: 6d3704ce (small blind) folded before Flop
+Seat 2: 1a9c8e6a (big blind) won ($0.93)
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 4: 822bc1f1 folded before Flop (didn't bet)
+Seat 5: f18eec72 folded on the Flop
+Seat 6: 79e8aa95 (button) folded before Flop
+
+
+Poker Hand #HD2710254404: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:39:56
+Table 'NLHWhite43' 6-max Seat #5 is the button
+Seat 1: 6d3704ce ($2.28 in chips)
+Seat 2: 1a9c8e6a ($2 in chips)
+Seat 3: Hero ($2.87 in chips)
+Seat 4: 822bc1f1 ($3.38 in chips)
+Seat 5: f18eec72 ($1.51 in chips)
+Seat 6: 79e8aa95 ($0.85 in chips)
+79e8aa95: posts small blind $0.01
+6d3704ce: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 1a9c8e6a 
+Dealt to Hero [2c 6s]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to 79e8aa95 
+1a9c8e6a: folds
+Hero: folds
+822bc1f1: folds
+f18eec72: raises $0.04 to $0.06
+79e8aa95: calls $0.05
+6d3704ce: folds
+*** FLOP *** [Jh 6c 5c]
+79e8aa95: checks
+f18eec72: checks
+*** TURN *** [Jh 6c 5c] [Jd]
+79e8aa95: bets $0.07
+f18eec72: folds
+Uncalled bet ($0.07) returned to 79e8aa95
+*** SHOWDOWN ***
+79e8aa95 collected $0.14 from pot
+*** SUMMARY ***
+Total pot $0.14 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [Jh 6c 5c Jd]
+Seat 1: 6d3704ce (big blind) folded before Flop
+Seat 2: 1a9c8e6a folded before Flop (didn't bet)
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 4: 822bc1f1 folded before Flop (didn't bet)
+Seat 5: f18eec72 (button) folded on the Turn
+Seat 6: 79e8aa95 (small blind) won ($0.14)
+
+
+Poker Hand #HD2710254250: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:38:45
+Table 'NLHWhite43' 6-max Seat #4 is the button
+Seat 1: 6d3704ce ($2.28 in chips)
+Seat 2: 1a9c8e6a ($2 in chips)
+Seat 3: Hero ($2.92 in chips)
+Seat 4: 822bc1f1 ($2.68 in chips)
+Seat 5: f18eec72 ($1.52 in chips)
+Seat 6: 79e8aa95 ($1.58 in chips)
+f18eec72: posts small blind $0.01
+79e8aa95: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 1a9c8e6a 
+Dealt to Hero [Ts As]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to 79e8aa95 
+6d3704ce: folds
+1a9c8e6a: folds
+Hero: raises $0.03 to $0.05
+822bc1f1: raises $0.11 to $0.16
+f18eec72: folds
+79e8aa95: calls $0.14
+Hero: folds
+*** FLOP *** [Kh Ah 2h]
+79e8aa95: checks
+822bc1f1: bets $0.19
+79e8aa95: raises $0.38 to $0.57
+822bc1f1: raises $1.95 to $2.52 and is all-in
+79e8aa95: folds
+Uncalled bet ($1.95) returned to 822bc1f1
+*** SHOWDOWN ***
+822bc1f1 collected $1.43 from pot
+*** SUMMARY ***
+Total pot $1.52 | Rake $0.07 | Jackpot $0.02 | Bingo $0 | Fortune $0 | Tax $0
+Board [Kh Ah 2h]
+Seat 1: 6d3704ce folded before Flop (didn't bet)
+Seat 2: 1a9c8e6a folded before Flop (didn't bet)
+Seat 3: Hero folded before Flop
+Seat 4: 822bc1f1 (button) won ($1.43)
+Seat 5: f18eec72 (small blind) folded before Flop
+Seat 6: 79e8aa95 (big blind) folded on the Flop
+
+
+Poker Hand #HD2710254111: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:37:41
+Table 'NLHWhite43' 6-max Seat #3 is the button
+Seat 1: 6d3704ce ($2.28 in chips)
+Seat 2: 1a9c8e6a ($2.07 in chips)
+Seat 3: Hero ($2.92 in chips)
+Seat 4: 822bc1f1 ($2.69 in chips)
+Seat 5: f18eec72 ($1.54 in chips)
+Seat 6: 79e8aa95 ($1.2 in chips)
+822bc1f1: posts small blind $0.01
+f18eec72: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 1a9c8e6a 
+Dealt to Hero [6c Tc]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to 79e8aa95 
+79e8aa95: raises $0.03 to $0.05
+6d3704ce: folds
+1a9c8e6a: calls $0.05
+Hero: folds
+822bc1f1: folds
+f18eec72: folds
+*** FLOP *** [Qh 3h 5h]
+79e8aa95: bets $0.05
+1a9c8e6a: calls $0.05
+*** TURN *** [Qh 3h 5h] [4c]
+79e8aa95: checks
+1a9c8e6a: bets $0.14
+79e8aa95: raises $0.17 to $0.31
+1a9c8e6a: calls $0.17
+*** RIVER *** [Qh 3h 5h 4c] [2h]
+79e8aa95: checks
+1a9c8e6a: checks
+79e8aa95: shows [Kh 9h] (a flush King high)
+1a9c8e6a: shows [3s 3c] (three of a kind, Threes)
+*** SHOWDOWN ***
+79e8aa95 collected $0.79 from pot
+*** SUMMARY ***
+Total pot $0.85 | Rake $0.04 | Jackpot $0.02 | Bingo $0 | Fortune $0 | Tax $0
+Board [Qh 3h 5h 4c 2h]
+Seat 1: 6d3704ce folded before Flop (didn't bet)
+Seat 2: 1a9c8e6a showed [3s 3c] and lost with three of a kind, Threes
+Seat 3: Hero (button) folded before Flop (didn't bet)
+Seat 4: 822bc1f1 (small blind) folded before Flop
+Seat 5: f18eec72 (big blind) folded before Flop
+Seat 6: 79e8aa95 showed [Kh 9h] and won ($0.79) with a flush King high
+
+
+Poker Hand #HD2710254008: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:36:57
+Table 'NLHWhite43' 6-max Seat #2 is the button
+Seat 1: 6d3704ce ($2.16 in chips)
+Seat 2: 1a9c8e6a ($2.07 in chips)
+Seat 3: Hero ($2.96 in chips)
+Seat 4: 822bc1f1 ($2.73 in chips)
+Seat 5: f18eec72 ($1.58 in chips)
+Seat 6: 79e8aa95 ($1.2 in chips)
+Hero: posts small blind $0.01
+822bc1f1: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 1a9c8e6a 
+Dealt to Hero [Jh Tc]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to 79e8aa95 
+f18eec72: raises $0.02 to $0.04
+79e8aa95: folds
+6d3704ce: calls $0.04
+1a9c8e6a: folds
+Hero: calls $0.03
+822bc1f1: calls $0.02
+*** FLOP *** [9s 4h 4s]
+Hero: checks
+822bc1f1: checks
+f18eec72: checks
+6d3704ce: bets $0.06
+Hero: folds
+822bc1f1: folds
+f18eec72: folds
+Uncalled bet ($0.06) returned to 6d3704ce
+*** SHOWDOWN ***
+6d3704ce collected $0.16 from pot
+*** SUMMARY ***
+Total pot $0.16 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [9s 4h 4s]
+Seat 1: 6d3704ce won ($0.16)
+Seat 2: 1a9c8e6a (button) folded before Flop (didn't bet)
+Seat 3: Hero (small blind) folded on the Flop
+Seat 4: 822bc1f1 (big blind) folded on the Flop
+Seat 5: f18eec72 folded on the Flop
+Seat 6: 79e8aa95 folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710253939: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:36:26
+Table 'NLHWhite43' 6-max Seat #1 is the button
+Seat 1: 6d3704ce ($2.16 in chips)
+Seat 2: 1a9c8e6a ($2.08 in chips)
+Seat 3: Hero ($2.98 in chips)
+Seat 4: 822bc1f1 ($2.64 in chips)
+Seat 5: f18eec72 ($1.58 in chips)
+Seat 6: 79e8aa95 ($1.26 in chips)
+1a9c8e6a: posts small blind $0.01
+Hero: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 1a9c8e6a 
+Dealt to Hero [3d Tc]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to 79e8aa95 
+822bc1f1: raises $0.04 to $0.06
+f18eec72: folds
+79e8aa95: calls $0.06
+6d3704ce: folds
+1a9c8e6a: folds
+Hero: folds
+*** FLOP *** [Ad Jd 9s]
+822bc1f1: bets $0.08
+79e8aa95: folds
+Uncalled bet ($0.08) returned to 822bc1f1
+*** SHOWDOWN ***
+822bc1f1 collected $0.15 from pot
+*** SUMMARY ***
+Total pot $0.15 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [Ad Jd 9s]
+Seat 1: 6d3704ce (button) folded before Flop (didn't bet)
+Seat 2: 1a9c8e6a (small blind) folded before Flop
+Seat 3: Hero (big blind) folded before Flop
+Seat 4: 822bc1f1 won ($0.15)
+Seat 5: f18eec72 folded before Flop (didn't bet)
+Seat 6: 79e8aa95 folded on the Flop
+
+
+Poker Hand #HD2710253905: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:36:11
+Table 'NLHWhite43' 6-max Seat #6 is the button
+Seat 1: 6d3704ce ($2.17 in chips)
+Seat 2: 1a9c8e6a ($2.1 in chips)
+Seat 3: Hero ($2.98 in chips)
+Seat 4: 822bc1f1 ($2.64 in chips)
+Seat 5: f18eec72 ($1.55 in chips)
+Seat 6: 79e8aa95 ($1.26 in chips)
+6d3704ce: posts small blind $0.01
+1a9c8e6a: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 1a9c8e6a 
+Dealt to Hero [8c Ah]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to 79e8aa95 
+Hero: folds
+822bc1f1: folds
+f18eec72: raises $0.04 to $0.06
+79e8aa95: folds
+6d3704ce: folds
+1a9c8e6a: folds
+Uncalled bet ($0.04) returned to f18eec72
+*** SHOWDOWN ***
+f18eec72 collected $0.05 from pot
+*** SUMMARY ***
+Total pot $0.05 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: 6d3704ce (small blind) folded before Flop
+Seat 2: 1a9c8e6a (big blind) folded before Flop
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 4: 822bc1f1 folded before Flop (didn't bet)
+Seat 5: f18eec72 collected ($0.05)
+Seat 6: 79e8aa95 (button) folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710253709: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:34:55
+Table 'NLHWhite43' 6-max Seat #5 is the button
+Seat 1: 6d3704ce ($2 in chips)
+Seat 2: 1a9c8e6a ($2.1 in chips)
+Seat 3: Hero ($2.98 in chips)
+Seat 4: 822bc1f1 ($2.69 in chips)
+Seat 5: f18eec72 ($1.55 in chips)
+Seat 6: 79e8aa95 ($1.39 in chips)
+79e8aa95: posts small blind $0.01
+6d3704ce: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to 6d3704ce 
+Dealt to 1a9c8e6a 
+Dealt to Hero [Ks 9s]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to 79e8aa95 
+1a9c8e6a: folds
+Hero: folds
+822bc1f1: raises $0.03 to $0.05
+f18eec72: folds
+79e8aa95: calls $0.04
+6d3704ce: calls $0.03
+*** FLOP *** [Qh 2c 9c]
+79e8aa95: checks
+6d3704ce: checks
+822bc1f1: checks
+*** TURN *** [Qh 2c 9c] [4d]
+79e8aa95: checks
+6d3704ce: checks
+822bc1f1: checks
+*** RIVER *** [Qh 2c 9c 4d] [3h]
+79e8aa95: bets $0.08
+6d3704ce: calls $0.08
+822bc1f1: folds
+79e8aa95: shows [Kd 8c] (King high)
+6d3704ce: shows [3s 2s] (two pair, Threes and Twos)
+*** SHOWDOWN ***
+6d3704ce collected $0.3 from pot
+*** SUMMARY ***
+Total pot $0.31 | Rake $0.01 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [Qh 2c 9c 4d 3h]
+Seat 1: 6d3704ce (big blind) showed [3s 2s] and won ($0.3) with two pair, Threes and Twos
+Seat 2: 1a9c8e6a folded before Flop (didn't bet)
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 4: 822bc1f1 folded on the River
+Seat 5: f18eec72 (button) folded before Flop (didn't bet)
+Seat 6: 79e8aa95 (small blind) showed [Kd 8c] and lost with King high
+
+
+Poker Hand #HD2710253535: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:33:39
+Table 'NLHWhite43' 6-max Seat #4 is the button
+Seat 1: e274389 ($1.16 in chips)
+Seat 2: 1a9c8e6a ($2.1 in chips)
+Seat 3: Hero ($3.48 in chips)
+Seat 4: 822bc1f1 ($2.69 in chips)
+Seat 5: f18eec72 ($1.01 in chips)
+Seat 6: 79e8aa95 ($1.45 in chips)
+f18eec72: posts small blind $0.01
+79e8aa95: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [Ah Ts]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to 79e8aa95 
+e274389: raises $0.04 to $0.06
+1a9c8e6a: folds
+Hero: calls $0.06
+822bc1f1: folds
+f18eec72: calls $0.05
+79e8aa95: calls $0.04
+*** FLOP *** [4d 3d Tc]
+f18eec72: checks
+79e8aa95: checks
+e274389: checks
+Hero: bets $0.16
+f18eec72: calls $0.16
+79e8aa95: folds
+e274389: folds
+*** TURN *** [4d 3d Tc] [9d]
+f18eec72: checks
+Hero: checks
+*** RIVER *** [4d 3d Tc 9d] [7h]
+f18eec72: bets $0.28
+Hero: calls $0.28
+f18eec72: shows [Td 9s] (two pair, Tens and Nines)
+Hero: shows [Ah Ts] (a pair of Tens)
+*** SHOWDOWN ***
+f18eec72 collected $1.04 from pot
+*** SUMMARY ***
+Total pot $1.12 | Rake $0.06 | Jackpot $0.02 | Bingo $0 | Fortune $0 | Tax $0
+Board [4d 3d Tc 9d 7h]
+Seat 1: e274389 folded on the Flop
+Seat 2: 1a9c8e6a folded before Flop (didn't bet)
+Seat 3: Hero showed [Ah Ts] and lost with a pair of Tens
+Seat 4: 822bc1f1 (button) folded before Flop (didn't bet)
+Seat 5: f18eec72 (small blind) showed [Td 9s] and won ($1.04) with two pair, Tens and Nines
+Seat 6: 79e8aa95 (big blind) folded on the Flop
+
+
+Poker Hand #HD2710253422: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:32:52
+Table 'NLHWhite43' 6-max Seat #3 is the button
+Seat 1: e274389 ($1.16 in chips)
+Seat 2: 1a9c8e6a ($2.1 in chips)
+Seat 3: Hero ($3.48 in chips)
+Seat 4: 822bc1f1 ($2.7 in chips)
+Seat 5: f18eec72 ($0.65 in chips)
+Seat 6: 79e8aa95 ($1.86 in chips)
+822bc1f1: posts small blind $0.01
+f18eec72: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [4d Qd]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to 79e8aa95 
+79e8aa95: raises $0.03 to $0.05
+e274389: folds
+1a9c8e6a: folds
+Hero: folds
+822bc1f1: folds
+f18eec72: calls $0.03
+*** FLOP *** [Jc 2c Qh]
+f18eec72: bets $0.02
+79e8aa95: calls $0.02
+*** TURN *** [Jc 2c Qh] [8s]
+f18eec72: bets $0.02
+79e8aa95: raises $0.07 to $0.09
+f18eec72: calls $0.07
+*** RIVER *** [Jc 2c Qh 8s] [6h]
+f18eec72: bets $0.25
+79e8aa95: calls $0.25
+f18eec72: shows [Js 7c] (a pair of Jacks)
+79e8aa95: shows [Ts Ac] (Ace high)
+*** SHOWDOWN ***
+f18eec72 collected $0.77 from pot
+*** SUMMARY ***
+Total pot $0.83 | Rake $0.04 | Jackpot $0.02 | Bingo $0 | Fortune $0 | Tax $0
+Board [Jc 2c Qh 8s 6h]
+Seat 1: e274389 folded before Flop (didn't bet)
+Seat 2: 1a9c8e6a folded before Flop (didn't bet)
+Seat 3: Hero (button) folded before Flop (didn't bet)
+Seat 4: 822bc1f1 (small blind) folded before Flop
+Seat 5: f18eec72 (big blind) showed [Js 7c] and won ($0.77) with a pair of Jacks
+Seat 6: 79e8aa95 showed [Ts Ac] and lost with Ace high
+
+
+Poker Hand #HD2710253209: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:31:19
+Table 'NLHWhite43' 6-max Seat #2 is the button
+Seat 1: e274389 ($1.23 in chips)
+Seat 2: 1a9c8e6a ($2.1 in chips)
+Seat 3: Hero ($3.49 in chips)
+Seat 4: 822bc1f1 ($2.47 in chips)
+Seat 5: f18eec72 ($0.67 in chips)
+Seat 6: 79e8aa95 ($2.01 in chips)
+Hero: posts small blind $0.01
+822bc1f1: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [7s 6c]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to 79e8aa95 
+f18eec72: calls $0.02
+79e8aa95: calls $0.02
+e274389: raises $0.05 to $0.07
+1a9c8e6a: folds
+Hero: folds
+822bc1f1: calls $0.05
+f18eec72: folds
+79e8aa95: calls $0.05
+*** FLOP *** [5d 8s 3h]
+822bc1f1: checks
+79e8aa95: checks
+e274389: checks
+*** TURN *** [5d 8s 3h] [As]
+822bc1f1: bets $0.08
+79e8aa95: calls $0.08
+e274389: folds
+*** RIVER *** [5d 8s 3h As] [Ah]
+822bc1f1: bets $0.2
+79e8aa95: folds
+Uncalled bet ($0.2) returned to 822bc1f1
+*** SHOWDOWN ***
+822bc1f1 collected $0.38 from pot
+*** SUMMARY ***
+Total pot $0.4 | Rake $0.02 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [5d 8s 3h As Ah]
+Seat 1: e274389 folded on the Turn
+Seat 2: 1a9c8e6a (button) folded before Flop (didn't bet)
+Seat 3: Hero (small blind) folded before Flop
+Seat 4: 822bc1f1 (big blind) won ($0.38)
+Seat 5: f18eec72 folded before Flop
+Seat 6: 79e8aa95 folded on the River
+
+
+Poker Hand #HD2710253127: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:30:42
+Table 'NLHWhite43' 6-max Seat #1 is the button
+Seat 1: e274389 ($1.23 in chips)
+Seat 2: 1a9c8e6a ($2.11 in chips)
+Seat 3: Hero ($3.54 in chips)
+Seat 4: 822bc1f1 ($2.47 in chips)
+Seat 5: f18eec72 ($0.67 in chips)
+Seat 6: 79e8aa95 ($1.95 in chips)
+1a9c8e6a: posts small blind $0.01
+Hero: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [Kc Ts]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to 79e8aa95 
+822bc1f1: folds
+f18eec72: folds
+79e8aa95: raises $0.03 to $0.05
+e274389: folds
+1a9c8e6a: folds
+Hero: calls $0.03
+*** FLOP *** [Qd Qh 4d]
+Hero: checks
+79e8aa95: checks
+*** TURN *** [Qd Qh 4d] [6h]
+Hero: checks
+79e8aa95: bets $0.06
+Hero: folds
+Uncalled bet ($0.06) returned to 79e8aa95
+*** SHOWDOWN ***
+79e8aa95 collected $0.11 from pot
+*** SUMMARY ***
+Total pot $0.11 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [Qd Qh 4d 6h]
+Seat 1: e274389 (button) folded before Flop (didn't bet)
+Seat 2: 1a9c8e6a (small blind) folded before Flop
+Seat 3: Hero (big blind) folded on the Turn
+Seat 4: 822bc1f1 folded before Flop (didn't bet)
+Seat 5: f18eec72 folded before Flop (didn't bet)
+Seat 6: 79e8aa95 won ($0.11)
+
+
+Poker Hand #HD2710253035: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:30:04
+Table 'NLHWhite43' 6-max Seat #6 is the button
+Seat 1: e274389 ($1.28 in chips)
+Seat 2: 1a9c8e6a ($2 in chips)
+Seat 3: Hero ($3.54 in chips)
+Seat 4: 822bc1f1 ($2.47 in chips)
+Seat 5: f18eec72 ($0.68 in chips)
+Seat 6: 79e8aa95 ($2 in chips)
+e274389: posts small blind $0.01
+1a9c8e6a: posts big blind $0.02
+f18eec72: posts missed blind $0.01
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [9d Jh]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to 79e8aa95 
+Hero: folds
+822bc1f1: folds
+f18eec72: folds
+79e8aa95: raises $0.03 to $0.05
+e274389: calls $0.04
+1a9c8e6a: raises $0.24 to $0.29
+79e8aa95: folds
+e274389: folds
+Uncalled bet ($0.24) returned to 1a9c8e6a
+*** SHOWDOWN ***
+1a9c8e6a collected $0.16 from pot
+*** SUMMARY ***
+Total pot $0.16 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: e274389 (small blind) folded before Flop
+Seat 2: 1a9c8e6a (big blind) collected ($0.16)
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 4: 822bc1f1 folded before Flop (didn't bet)
+Seat 5: f18eec72 folded before Flop
+Seat 6: 79e8aa95 (button) folded before Flop
+
+
+Poker Hand #HD2710252941: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:29:27
+Table 'NLHWhite43' 6-max Seat #4 is the button
+Seat 1: e274389 ($1.3 in chips)
+Seat 2: 1a9c8e6a ($2 in chips)
+Seat 3: Hero ($3.54 in chips)
+Seat 4: 822bc1f1 ($2.4 in chips)
+Seat 6: 79e8aa95 ($2.05 in chips)
+79e8aa95: posts small blind $0.01
+e274389: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [2s 5d]
+Dealt to 822bc1f1 
+Dealt to 79e8aa95 
+1a9c8e6a: folds
+Hero: folds
+822bc1f1: raises $0.03 to $0.05
+79e8aa95: calls $0.04
+e274389: folds
+*** FLOP *** [9c Ks Ad]
+79e8aa95: checks
+822bc1f1: checks
+*** TURN *** [9c Ks Ad] [5c]
+79e8aa95: checks
+822bc1f1: checks
+*** RIVER *** [9c Ks Ad 5c] [7d]
+79e8aa95: checks
+822bc1f1: checks
+79e8aa95: shows [2c 4c] (Ace high)
+822bc1f1: shows [Qh 8c] (Ace high)
+*** SHOWDOWN ***
+822bc1f1 collected $0.12 from pot
+*** SUMMARY ***
+Total pot $0.12 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [9c Ks Ad 5c 7d]
+Seat 1: e274389 (big blind) folded before Flop
+Seat 2: 1a9c8e6a folded before Flop (didn't bet)
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 4: 822bc1f1 (button) showed [Qh 8c] and won ($0.12) with Ace high
+Seat 6: 79e8aa95 (small blind) showed [2c 4c] and lost with Ace high
+
+
+Poker Hand #HD2710252705: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:27:44
+Table 'NLHWhite43' 6-max Seat #3 is the button
+Seat 1: e274389 ($1.4 in chips)
+Seat 2: 1a9c8e6a ($2 in chips)
+Seat 3: Hero ($3.54 in chips)
+Seat 4: 822bc1f1 ($2.41 in chips)
+Seat 5: f18eec72 ($0.37 in chips)
+Seat 6: 79e8aa95 ($1.63 in chips)
+822bc1f1: posts small blind $0.01
+f18eec72: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [Th 7s]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to 79e8aa95 
+79e8aa95: raises $0.03 to $0.05
+e274389: calls $0.05
+1a9c8e6a: folds
+Hero: folds
+822bc1f1: folds
+f18eec72: raises $0.05 to $0.1
+79e8aa95: calls $0.05
+e274389: calls $0.05
+*** FLOP *** [7h 9c Ah]
+f18eec72: checks
+79e8aa95: bets $0.16
+e274389: folds
+f18eec72: calls $0.16
+*** TURN *** [7h 9c Ah] [3c]
+f18eec72: bets $0.11 and is all-in
+79e8aa95: calls $0.11
+f18eec72: shows [As Jc] (a pair of Aces)
+79e8aa95: shows [7c Ac] (two pair, Aces and Sevens)
+*** RIVER *** [7h 9c Ah 3c] [Kc]
+*** SHOWDOWN ***
+79e8aa95 collected $0.79 from pot
+*** SUMMARY ***
+Total pot $0.85 | Rake $0.04 | Jackpot $0.02 | Bingo $0 | Fortune $0 | Tax $0
+Board [7h 9c Ah 3c Kc]
+Seat 1: e274389 folded on the Flop
+Seat 2: 1a9c8e6a folded before Flop (didn't bet)
+Seat 3: Hero (button) folded before Flop (didn't bet)
+Seat 4: 822bc1f1 (small blind) folded before Flop
+Seat 5: f18eec72 (big blind) showed [As Jc] and lost with a pair of Aces
+Seat 6: 79e8aa95 showed [7c Ac] and won ($0.79) with a flush Ace high
+
+
+Poker Hand #HD2710252583: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:26:47
+Table 'NLHWhite43' 6-max Seat #2 is the button
+Seat 1: e274389 ($1.4 in chips)
+Seat 2: 1a9c8e6a ($2 in chips)
+Seat 3: Hero ($3.55 in chips)
+Seat 4: 822bc1f1 ($2.43 in chips)
+Seat 5: f18eec72 ($0.51 in chips)
+Seat 6: 79e8aa95 ($1.47 in chips)
+Hero: posts small blind $0.01
+822bc1f1: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [6s 5s]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to 79e8aa95 
+f18eec72: raises $0.04 to $0.06
+79e8aa95: calls $0.06
+e274389: folds
+1a9c8e6a: folds
+Hero: folds
+822bc1f1: folds
+*** FLOP *** [Kd Qh 3s]
+f18eec72: checks
+79e8aa95: checks
+*** TURN *** [Kd Qh 3s] [4c]
+f18eec72: checks
+79e8aa95: bets $0.08
+f18eec72: calls $0.08
+*** RIVER *** [Kd Qh 3s 4c] [6c]
+f18eec72: checks
+79e8aa95: bets $0.24
+f18eec72: folds
+Uncalled bet ($0.24) returned to 79e8aa95
+*** SHOWDOWN ***
+79e8aa95 collected $0.3 from pot
+*** SUMMARY ***
+Total pot $0.31 | Rake $0.01 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [Kd Qh 3s 4c 6c]
+Seat 1: e274389 folded before Flop (didn't bet)
+Seat 2: 1a9c8e6a (button) folded before Flop (didn't bet)
+Seat 3: Hero (small blind) folded before Flop
+Seat 4: 822bc1f1 (big blind) folded before Flop
+Seat 5: f18eec72 folded on the River
+Seat 6: 79e8aa95 won ($0.3)
+
+
+Poker Hand #HD2710252489: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:26:01
+Table 'NLHWhite43' 6-max Seat #1 is the button
+Seat 1: e274389 ($1.27 in chips)
+Seat 2: 1a9c8e6a ($2 in chips)
+Seat 3: Hero ($3.57 in chips)
+Seat 4: 822bc1f1 ($2.43 in chips)
+Seat 5: f18eec72 ($0.51 in chips)
+Seat 6: 79e8aa95 ($1.58 in chips)
+1a9c8e6a: posts small blind $0.01
+Hero: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [9h Th]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to 79e8aa95 
+822bc1f1: folds
+f18eec72: folds
+79e8aa95: calls $0.02
+e274389: raises $0.04 to $0.06
+1a9c8e6a: folds
+Hero: folds
+79e8aa95: calls $0.04
+*** FLOP *** [Tc 7h 5d]
+79e8aa95: checks
+e274389: bets $0.05
+79e8aa95: calls $0.05
+*** TURN *** [Tc 7h 5d] [2h]
+79e8aa95: checks
+e274389: bets $0.09
+79e8aa95: folds
+Uncalled bet ($0.09) returned to e274389
+*** SHOWDOWN ***
+e274389 collected $0.24 from pot
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.01 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [Tc 7h 5d 2h]
+Seat 1: e274389 (button) showed [Ks Kd] and won ($0.24)
+Seat 2: 1a9c8e6a (small blind) folded before Flop
+Seat 3: Hero (big blind) folded before Flop
+Seat 4: 822bc1f1 folded before Flop (didn't bet)
+Seat 5: f18eec72 folded before Flop (didn't bet)
+Seat 6: 79e8aa95 folded on the Turn
+
+
+Poker Hand #HD2710252383: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:25:09
+Table 'NLHWhite43' 6-max Seat #6 is the button
+Seat 1: e274389 ($1.15 in chips)
+Seat 2: 1a9c8e6a ($2 in chips)
+Seat 3: Hero ($3.57 in chips)
+Seat 4: 822bc1f1 ($2.43 in chips)
+Seat 5: f18eec72 ($0.51 in chips)
+Seat 6: 79e8aa95 ($1.69 in chips)
+e274389: posts small blind $0.01
+1a9c8e6a: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [Jh 6h]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to 79e8aa95 
+Hero: folds
+822bc1f1: folds
+f18eec72: folds
+79e8aa95: calls $0.02
+e274389: raises $0.03 to $0.05
+1a9c8e6a: folds
+79e8aa95: calls $0.03
+*** FLOP *** [9h Kd Qc]
+e274389: bets $0.06
+79e8aa95: calls $0.06
+*** TURN *** [9h Kd Qc] [Kc]
+e274389: bets $0.12
+79e8aa95: folds
+Uncalled bet ($0.12) returned to e274389
+*** SHOWDOWN ***
+e274389 collected $0.23 from pot
+*** SUMMARY ***
+Total pot $0.24 | Rake $0.01 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [9h Kd Qc Kc]
+Seat 1: e274389 (small blind) won ($0.23)
+Seat 2: 1a9c8e6a (big blind) folded before Flop
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 4: 822bc1f1 folded before Flop (didn't bet)
+Seat 5: f18eec72 folded before Flop (didn't bet)
+Seat 6: 79e8aa95 (button) folded on the Turn
+
+
+Poker Hand #HD2710252297: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:24:34
+Table 'NLHWhite43' 6-max Seat #5 is the button
+Seat 1: e274389 ($1.17 in chips)
+Seat 2: 1a9c8e6a ($2 in chips)
+Seat 3: Hero ($3.57 in chips)
+Seat 4: 822bc1f1 ($2.36 in chips)
+Seat 5: f18eec72 ($0.51 in chips)
+Seat 6: 79e8aa95 ($1.74 in chips)
+79e8aa95: posts small blind $0.01
+e274389: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [5d 8c]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to 79e8aa95 
+1a9c8e6a: folds
+Hero: folds
+822bc1f1: raises $0.03 to $0.05
+f18eec72: folds
+79e8aa95: calls $0.04
+e274389: folds
+*** FLOP *** [Jd 9s Ad]
+79e8aa95: checks
+822bc1f1: bets $0.06
+79e8aa95: folds
+Uncalled bet ($0.06) returned to 822bc1f1
+*** SHOWDOWN ***
+822bc1f1 collected $0.12 from pot
+*** SUMMARY ***
+Total pot $0.12 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [Jd 9s Ad]
+Seat 1: e274389 (big blind) folded before Flop
+Seat 2: 1a9c8e6a folded before Flop (didn't bet)
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 4: 822bc1f1 won ($0.12)
+Seat 5: f18eec72 (button) folded before Flop (didn't bet)
+Seat 6: 79e8aa95 (small blind) folded on the Flop
+
+
+Poker Hand #HD2710252239: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:24:07
+Table 'NLHWhite43' 6-max Seat #4 is the button
+Seat 1: e274389 ($1.17 in chips)
+Seat 2: 1a9c8e6a ($2 in chips)
+Seat 3: Hero ($3.57 in chips)
+Seat 4: 822bc1f1 ($2.36 in chips)
+Seat 5: f18eec72 ($0.53 in chips)
+Seat 6: 79e8aa95 ($1.72 in chips)
+f18eec72: posts small blind $0.01
+79e8aa95: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [Jd 4d]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to 79e8aa95 
+e274389: folds
+1a9c8e6a: folds
+Hero: folds
+822bc1f1: folds
+f18eec72: calls $0.01
+79e8aa95: checks
+*** FLOP *** [Kc 7d 3d]
+f18eec72: checks
+79e8aa95: bets $0.02
+f18eec72: folds
+Uncalled bet ($0.02) returned to 79e8aa95
+*** SHOWDOWN ***
+79e8aa95 collected $0.04 from pot
+*** SUMMARY ***
+Total pot $0.04 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [Kc 7d 3d]
+Seat 1: e274389 folded before Flop (didn't bet)
+Seat 2: 1a9c8e6a folded before Flop (didn't bet)
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 4: 822bc1f1 (button) folded before Flop (didn't bet)
+Seat 5: f18eec72 (small blind) folded on the Flop
+Seat 6: 79e8aa95 (big blind) won ($0.04)
+
+
+Poker Hand #HD2710252029: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:22:34
+Table 'NLHWhite43' 6-max Seat #3 is the button
+Seat 1: e274389 ($1.17 in chips)
+Seat 2: 1a9c8e6a ($2 in chips)
+Seat 3: Hero ($3.22 in chips)
+Seat 4: 822bc1f1 ($2.41 in chips)
+Seat 5: f18eec72 ($0.55 in chips)
+Seat 6: 79e8aa95 ($2.05 in chips)
+822bc1f1: posts small blind $0.01
+f18eec72: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [8h Ad]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to 79e8aa95 
+79e8aa95: raises $0.03 to $0.05
+e274389: folds
+1a9c8e6a: folds
+Hero: calls $0.05
+822bc1f1: calls $0.04
+f18eec72: folds
+*** FLOP *** [Qh 8s 5h]
+822bc1f1: checks
+79e8aa95: checks
+Hero: bets $0.06
+822bc1f1: folds
+79e8aa95: calls $0.06
+*** TURN *** [Qh 8s 5h] [6c]
+79e8aa95: checks
+Hero: checks
+*** RIVER *** [Qh 8s 5h 6c] [2s]
+79e8aa95: bets $0.22
+Hero: calls $0.22
+79e8aa95: shows [Jc Th] (Queen high)
+Hero: shows [8h Ad] (a pair of Eights)
+*** SHOWDOWN ***
+Hero collected $0.68 from pot
+*** SUMMARY ***
+Total pot $0.73 | Rake $0.03 | Jackpot $0.02 | Bingo $0 | Fortune $0 | Tax $0
+Board [Qh 8s 5h 6c 2s]
+Seat 1: e274389 folded before Flop (didn't bet)
+Seat 2: 1a9c8e6a folded before Flop (didn't bet)
+Seat 3: Hero (button) showed [8h Ad] and won ($0.68) with a pair of Eights
+Seat 4: 822bc1f1 (small blind) folded on the Flop
+Seat 5: f18eec72 (big blind) folded before Flop
+Seat 6: 79e8aa95 showed [Jc Th] and lost with Queen high
+
+
+Poker Hand #HD2710251940: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:21:53
+Table 'NLHWhite43' 6-max Seat #2 is the button
+Seat 1: e274389 ($1.17 in chips)
+Seat 2: 1a9c8e6a ($2 in chips)
+Seat 3: Hero ($3.23 in chips)
+Seat 4: 822bc1f1 ($2.43 in chips)
+Seat 5: f18eec72 ($0.57 in chips)
+Seat 6: 79e8aa95 ($2 in chips)
+Hero: posts small blind $0.01
+822bc1f1: posts big blind $0.02
+79e8aa95: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [7s 4d]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to 79e8aa95 
+f18eec72: calls $0.02
+79e8aa95: checks
+e274389: folds
+1a9c8e6a: folds
+Hero: folds
+822bc1f1: checks
+*** FLOP *** [7h Ts Ac]
+822bc1f1: checks
+f18eec72: checks
+79e8aa95: bets $0.04
+822bc1f1: folds
+f18eec72: folds
+Uncalled bet ($0.04) returned to 79e8aa95
+*** SHOWDOWN ***
+79e8aa95 collected $0.07 from pot
+*** SUMMARY ***
+Total pot $0.07 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [7h Ts Ac]
+Seat 1: e274389 folded before Flop (didn't bet)
+Seat 2: 1a9c8e6a (button) folded before Flop (didn't bet)
+Seat 3: Hero (small blind) folded before Flop
+Seat 4: 822bc1f1 (big blind) folded on the Flop
+Seat 5: f18eec72 folded on the Flop
+Seat 6: 79e8aa95 won ($0.07)
+
+
+Poker Hand #HD2710251865: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:21:19
+Table 'NLHWhite43' 6-max Seat #1 is the button
+Seat 1: e274389 ($1.17 in chips)
+Seat 2: 1a9c8e6a ($2 in chips)
+Seat 3: Hero ($3.16 in chips)
+Seat 4: 822bc1f1 ($2.43 in chips)
+Seat 5: f18eec72 ($0.63 in chips)
+1a9c8e6a: posts small blind $0.01
+Hero: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [8c 7h]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+822bc1f1: folds
+f18eec72: calls $0.02
+e274389: folds
+1a9c8e6a: folds
+Hero: raises $0.04 to $0.06
+f18eec72: calls $0.04
+*** FLOP *** [9d Ad 2h]
+Hero: bets $0.08
+f18eec72: folds
+Uncalled bet ($0.08) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.13 from pot
+*** SUMMARY ***
+Total pot $0.13 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [9d Ad 2h]
+Seat 1: e274389 (button) folded before Flop (didn't bet)
+Seat 2: 1a9c8e6a (small blind) folded before Flop
+Seat 3: Hero (big blind) won ($0.13)
+Seat 4: 822bc1f1 folded before Flop (didn't bet)
+Seat 5: f18eec72 folded on the Flop
+
+
+Poker Hand #HD2710251796: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:20:47
+Table 'NLHWhite43' 6-max Seat #5 is the button
+Seat 1: e274389 ($1.22 in chips)
+Seat 2: 1a9c8e6a ($2 in chips)
+Seat 3: Hero ($3.1 in chips)
+Seat 4: 822bc1f1 ($2.43 in chips)
+Seat 5: f18eec72 ($0.63 in chips)
+Seat 6: f8941516 ($1.17 in chips)
+f8941516: posts small blind $0.01
+e274389: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [Ac Kc]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to f8941516 
+1a9c8e6a: folds
+Hero: raises $0.03 to $0.05
+822bc1f1: folds
+f18eec72: folds
+f8941516: folds
+e274389: calls $0.03
+*** FLOP *** [8d Kd 6h]
+e274389: checks
+Hero: bets $0.06
+e274389: folds
+Uncalled bet ($0.06) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.11 from pot
+*** SUMMARY ***
+Total pot $0.11 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [8d Kd 6h]
+Seat 1: e274389 (big blind) folded on the Flop
+Seat 2: 1a9c8e6a folded before Flop (didn't bet)
+Seat 3: Hero won ($0.11)
+Seat 4: 822bc1f1 folded before Flop (didn't bet)
+Seat 5: f18eec72 (button) folded before Flop (didn't bet)
+Seat 6: f8941516 (small blind) folded before Flop
+
+
+Poker Hand #HD2710251661: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:19:49
+Table 'NLHWhite43' 6-max Seat #4 is the button
+Seat 1: e274389 ($1.22 in chips)
+Seat 2: 1a9c8e6a ($2 in chips)
+Seat 3: Hero ($3 in chips)
+Seat 4: 822bc1f1 ($2.43 in chips)
+Seat 5: f18eec72 ($0.68 in chips)
+Seat 6: f8941516 ($1.22 in chips)
+f18eec72: posts small blind $0.01
+f8941516: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [3h Ad]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+Dealt to f8941516 
+e274389: folds
+1a9c8e6a: folds
+Hero: raises $0.03 to $0.05
+822bc1f1: folds
+f18eec72: calls $0.04
+f8941516: calls $0.03
+*** FLOP *** [4c 8h 9d]
+f18eec72: checks
+f8941516: checks
+Hero: checks
+*** TURN *** [4c 8h 9d] [6c]
+f18eec72: checks
+f8941516: checks
+Hero: checks
+*** RIVER *** [4c 8h 9d 6c] [3d]
+f18eec72: checks
+f8941516: checks
+Hero: checks
+f18eec72: shows [Kd Qh] (King high)
+f8941516: shows [Kc As] (Ace high)
+Hero: shows [3h Ad] (a pair of Threes)
+*** SHOWDOWN ***
+Hero collected $0.15 from pot
+*** SUMMARY ***
+Total pot $0.15 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [4c 8h 9d 6c 3d]
+Seat 1: e274389 folded before Flop (didn't bet)
+Seat 2: 1a9c8e6a folded before Flop (didn't bet)
+Seat 3: Hero showed [3h Ad] and won ($0.15) with a pair of Threes
+Seat 4: 822bc1f1 (button) folded before Flop (didn't bet)
+Seat 5: f18eec72 (small blind) showed [Kd Qh] and lost with King high
+Seat 6: f8941516 (big blind) showed [Kc As] and lost with Ace high
+
+
+Poker Hand #HD2710251632: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:19:33
+Table 'NLHWhite43' 6-max Seat #3 is the button
+Seat 1: e274389 ($1.22 in chips)
+Seat 2: 1a9c8e6a ($2 in chips)
+Seat 3: Hero ($3 in chips)
+Seat 4: 822bc1f1 ($2.41 in chips)
+Seat 5: f18eec72 ($0.7 in chips)
+822bc1f1: posts small blind $0.01
+f18eec72: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [Ts 2s]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+e274389: folds
+1a9c8e6a: folds
+Hero: folds
+822bc1f1: raises $0.04 to $0.06
+f18eec72: folds
+Uncalled bet ($0.04) returned to 822bc1f1
+*** SHOWDOWN ***
+822bc1f1 collected $0.04 from pot
+*** SUMMARY ***
+Total pot $0.04 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: e274389 folded before Flop (didn't bet)
+Seat 2: 1a9c8e6a folded before Flop (didn't bet)
+Seat 3: Hero (button) folded before Flop (didn't bet)
+Seat 4: 822bc1f1 (small blind) collected ($0.04)
+Seat 5: f18eec72 (big blind) folded before Flop
+
+
+Poker Hand #HD2710251470: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:18:28
+Table 'NLHWhite43' 6-max Seat #2 is the button
+Seat 1: e274389 ($1.22 in chips)
+Seat 2: 1a9c8e6a ($2 in chips)
+Seat 3: Hero ($3.01 in chips)
+Seat 4: 822bc1f1 ($2.43 in chips)
+Seat 5: f18eec72 ($0.59 in chips)
+Hero: posts small blind $0.01
+822bc1f1: posts big blind $0.02
+f18eec72: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [4s Qs]
+Dealt to 822bc1f1 
+Dealt to f18eec72 
+f18eec72: checks
+e274389: folds
+1a9c8e6a: raises $0.07 to $0.09
+Hero: folds
+822bc1f1: folds
+f18eec72: calls $0.07
+*** FLOP *** [8d 3s 7d]
+f18eec72: checks
+1a9c8e6a: checks
+*** TURN *** [8d 3s 7d] [5d]
+f18eec72: checks
+1a9c8e6a: checks
+*** RIVER *** [8d 3s 7d 5d] [4c]
+f18eec72: bets $0.21
+1a9c8e6a: folds
+Uncalled bet ($0.21) returned to f18eec72
+*** SHOWDOWN ***
+f18eec72 collected $0.2 from pot
+*** SUMMARY ***
+Total pot $0.21 | Rake $0.01 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [8d 3s 7d 5d 4c]
+Seat 1: e274389 folded before Flop (didn't bet)
+Seat 2: 1a9c8e6a (button) folded on the River
+Seat 3: Hero (small blind) folded before Flop
+Seat 4: 822bc1f1 (big blind) folded before Flop
+Seat 5: f18eec72 showed [6d 9d] and won ($0.2)
+
+
+Poker Hand #HD2710251448: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:18:18
+Table 'NLHWhite43' 6-max Seat #1 is the button
+Seat 1: e274389 ($1.22 in chips)
+Seat 2: 1a9c8e6a ($2 in chips)
+Seat 3: Hero ($3 in chips)
+Seat 4: 822bc1f1 ($2.43 in chips)
+1a9c8e6a: posts small blind $0.01
+Hero: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [Qs 9d]
+Dealt to 822bc1f1 
+822bc1f1: folds
+e274389: folds
+1a9c8e6a: folds
+Uncalled bet ($0.01) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.02 from pot
+*** SUMMARY ***
+Total pot $0.02 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: e274389 (button) folded before Flop (didn't bet)
+Seat 2: 1a9c8e6a (small blind) folded before Flop
+Seat 3: Hero (big blind) collected ($0.02)
+Seat 4: 822bc1f1 folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710251408: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:17:59
+Table 'NLHWhite43' 6-max Seat #4 is the button
+Seat 1: e274389 ($1.2 in chips)
+Seat 2: 1a9c8e6a ($2 in chips)
+Seat 3: Hero ($3 in chips)
+Seat 4: 822bc1f1 ($2.43 in chips)
+e274389: posts small blind $0.01
+1a9c8e6a: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [8s Qc]
+Dealt to 822bc1f1 
+Hero: folds
+822bc1f1: folds
+e274389: raises $0.04 to $0.06
+1a9c8e6a: folds
+Uncalled bet ($0.04) returned to e274389
+*** SHOWDOWN ***
+e274389 collected $0.04 from pot
+*** SUMMARY ***
+Total pot $0.04 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: e274389 (small blind) collected ($0.04)
+Seat 2: 1a9c8e6a (big blind) folded before Flop
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 4: 822bc1f1 (button) folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710251273: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:16:59
+Table 'NLHWhite43' 6-max Seat #3 is the button
+Seat 1: e274389 ($2.44 in chips)
+Seat 2: 1a9c8e6a ($2 in chips)
+Seat 3: Hero ($1.24 in chips)
+Seat 4: 822bc1f1 ($2.44 in chips)
+Seat 5: f0b326bb ($0.95 in chips)
+Seat 6: f8941516 ($0.85 in chips)
+822bc1f1: posts small blind $0.01
+f0b326bb: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [Qc 9c]
+Dealt to 822bc1f1 
+Dealt to f0b326bb 
+Dealt to f8941516 
+f8941516: calls $0.02
+e274389: raises $0.03 to $0.05
+1a9c8e6a: folds
+Hero: calls $0.05
+822bc1f1: folds
+f0b326bb: folds
+f8941516: calls $0.03
+*** FLOP *** [Jc Kc 9d]
+f8941516: bets $0.14
+e274389: calls $0.14
+Hero: calls $0.14
+*** TURN *** [Jc Kc 9d] [9s]
+f8941516: bets $0.66 and is all-in
+e274389: calls $0.66
+Hero: raises $0.39 to $1.05 and is all-in
+e274389: calls $0.39
+Hero: shows [Qc 9c] (three of a kind, Nines)
+f8941516: shows [Th Ks] (two pair, Kings and Nines)
+e274389: shows [Qs Kh] (two pair, Kings and Nines)
+Hero: Chooses to EV Cashout
+*** RIVER *** [Jc Kc 9d 9s] [3c]
+Hero: Pays Cashout Risk ($0.19)
+*** SHOWDOWN ***
+Hero collected $2.44 from pot
+Hero collected $0.75 from pot
+*** SUMMARY ***
+Total pot $3.36 | Rake $0.15 | Jackpot $0.02 | Bingo $0 | Fortune $0 | Tax $0
+Board [Jc Kc 9d 9s 3c]
+Seat 1: e274389 showed [Qs Kh] and lost with two pair, Kings and Nines
+Seat 2: 1a9c8e6a folded before Flop (didn't bet)
+Seat 3: Hero (button) showed [Qc 9c] and won ($3.19) with a flush King high, Cashout Risk ($0.19)
+Seat 4: 822bc1f1 (small blind) folded before Flop
+Seat 5: f0b326bb (big blind) folded before Flop
+Seat 6: f8941516 showed [Th Ks] and lost with two pair, Kings and Nines
+
+
+Poker Hand #HD2710251248: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:16:48
+Table 'NLHWhite43' 6-max Seat #2 is the button
+Seat 1: e274389 ($2.44 in chips)
+Seat 2: 1a9c8e6a ($2 in chips)
+Seat 3: Hero ($1.25 in chips)
+Seat 4: 822bc1f1 ($2.43 in chips)
+Seat 5: f0b326bb ($0.95 in chips)
+Seat 6: f8941516 ($0.85 in chips)
+Hero: posts small blind $0.01
+822bc1f1: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [8c 3s]
+Dealt to 822bc1f1 
+Dealt to f0b326bb 
+Dealt to f8941516 
+f0b326bb: folds
+f8941516: folds
+e274389: folds
+1a9c8e6a: folds
+Hero: folds
+Uncalled bet ($0.01) returned to 822bc1f1
+*** SHOWDOWN ***
+822bc1f1 collected $0.02 from pot
+*** SUMMARY ***
+Total pot $0.02 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: e274389 folded before Flop (didn't bet)
+Seat 2: 1a9c8e6a (button) folded before Flop (didn't bet)
+Seat 3: Hero (small blind) folded before Flop
+Seat 4: 822bc1f1 (big blind) collected ($0.02)
+Seat 5: f0b326bb folded before Flop (didn't bet)
+Seat 6: f8941516 folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710251129: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:16:02
+Table 'NLHWhite43' 6-max Seat #1 is the button
+Seat 1: e274389 ($2.16 in chips)
+Seat 2: 1a9c8e6a ($2 in chips)
+Seat 3: Hero ($1.57 in chips)
+Seat 4: 822bc1f1 ($2.43 in chips)
+Seat 5: f0b326bb ($0.95 in chips)
+Seat 6: f8941516 ($0.85 in chips)
+1a9c8e6a: posts small blind $0.01
+Hero: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [Jd Ac]
+Dealt to 822bc1f1 
+Dealt to f0b326bb 
+Dealt to f8941516 
+822bc1f1: folds
+f0b326bb: folds
+f8941516: folds
+e274389: raises $0.04 to $0.06
+1a9c8e6a: folds
+Hero: raises $0.1 to $0.16
+e274389: calls $0.1
+*** FLOP *** [Qc 7s 7h]
+Hero: bets $0.16
+e274389: raises $0.33 to $0.49
+Hero: folds
+Uncalled bet ($0.33) returned to e274389
+*** SHOWDOWN ***
+e274389 collected $0.6 from pot
+*** SUMMARY ***
+Total pot $0.65 | Rake $0.03 | Jackpot $0.02 | Bingo $0 | Fortune $0 | Tax $0
+Board [Qc 7s 7h]
+Seat 1: e274389 (button) won ($0.6)
+Seat 2: 1a9c8e6a (small blind) folded before Flop
+Seat 3: Hero (big blind) folded on the Flop
+Seat 4: 822bc1f1 folded before Flop (didn't bet)
+Seat 5: f0b326bb folded before Flop (didn't bet)
+Seat 6: f8941516 folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710250973: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:14:58
+Table 'NLHWhite43' 6-max Seat #6 is the button
+Seat 1: e274389 ($2.39 in chips)
+Seat 2: 1a9c8e6a ($2 in chips)
+Seat 3: Hero ($1.8 in chips)
+Seat 4: 822bc1f1 ($2 in chips)
+Seat 5: f0b326bb ($0.95 in chips)
+Seat 6: f8941516 ($0.85 in chips)
+e274389: posts small blind $0.01
+1a9c8e6a: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [Js Ad]
+Dealt to 822bc1f1 
+Dealt to f0b326bb 
+Dealt to f8941516 
+Hero: raises $0.03 to $0.05
+822bc1f1: calls $0.05
+f0b326bb: folds
+f8941516: folds
+e274389: raises $0.06 to $0.11
+1a9c8e6a: folds
+Hero: calls $0.06
+822bc1f1: calls $0.06
+*** FLOP *** [2c 6d Qd]
+e274389: bets $0.12
+Hero: calls $0.12
+822bc1f1: raises $0.23 to $0.35
+e274389: folds
+Hero: folds
+Uncalled bet ($0.23) returned to 822bc1f1
+*** SHOWDOWN ***
+822bc1f1 collected $0.66 from pot
+*** SUMMARY ***
+Total pot $0.71 | Rake $0.03 | Jackpot $0.02 | Bingo $0 | Fortune $0 | Tax $0
+Board [2c 6d Qd]
+Seat 1: e274389 (small blind) folded on the Flop
+Seat 2: 1a9c8e6a (big blind) folded before Flop
+Seat 3: Hero folded on the Flop
+Seat 4: 822bc1f1 won ($0.66)
+Seat 5: f0b326bb folded before Flop (didn't bet)
+Seat 6: f8941516 (button) folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710250824: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:13:54
+Table 'NLHWhite43' 6-max Seat #5 is the button
+Seat 1: e274389 ($2.41 in chips)
+Seat 2: 1a9c8e6a ($2 in chips)
+Seat 3: Hero ($2.05 in chips)
+Seat 4: 822bc1f1 ($2 in chips)
+Seat 5: f0b326bb ($0.7 in chips)
+Seat 6: f8941516 ($0.86 in chips)
+f8941516: posts small blind $0.01
+e274389: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [Kh Jh]
+Dealt to 822bc1f1 
+Dealt to f0b326bb 
+Dealt to f8941516 
+1a9c8e6a: folds
+Hero: raises $0.03 to $0.05
+822bc1f1: folds
+f0b326bb: calls $0.05
+f8941516: folds
+e274389: folds
+*** FLOP *** [Ts Jd 7d]
+Hero: bets $0.06
+f0b326bb: raises $0.14 to $0.2
+Hero: calls $0.14
+*** TURN *** [Ts Jd 7d] [9c]
+Hero: checks
+f0b326bb: bets $0.37
+Hero: folds
+Uncalled bet ($0.37) returned to f0b326bb
+*** SHOWDOWN ***
+f0b326bb collected $0.5 from pot
+*** SUMMARY ***
+Total pot $0.53 | Rake $0.03 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [Ts Jd 7d 9c]
+Seat 1: e274389 (big blind) folded before Flop
+Seat 2: 1a9c8e6a folded before Flop (didn't bet)
+Seat 3: Hero folded on the Turn
+Seat 4: 822bc1f1 folded before Flop (didn't bet)
+Seat 5: f0b326bb (button) won ($0.5)
+Seat 6: f8941516 (small blind) folded before Flop
+
+
+Poker Hand #HD2710250762: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:13:30
+Table 'NLHWhite43' 6-max Seat #4 is the button
+Seat 1: e274389 ($2.41 in chips)
+Seat 2: 1a9c8e6a ($2 in chips)
+Seat 3: Hero ($2.02 in chips)
+Seat 4: 822bc1f1 ($2 in chips)
+Seat 5: f0b326bb ($0.71 in chips)
+Seat 6: f8941516 ($0.88 in chips)
+f0b326bb: posts small blind $0.01
+f8941516: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [7c Ks]
+Dealt to 822bc1f1 
+Dealt to f0b326bb 
+Dealt to f8941516 
+e274389: folds
+1a9c8e6a: folds
+Hero: raises $0.03 to $0.05
+822bc1f1: folds
+f0b326bb: folds
+f8941516: folds
+Uncalled bet ($0.03) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.05 from pot
+*** SUMMARY ***
+Total pot $0.05 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: e274389 folded before Flop (didn't bet)
+Seat 2: 1a9c8e6a folded before Flop (didn't bet)
+Seat 3: Hero collected ($0.05)
+Seat 4: 822bc1f1 (button) folded before Flop (didn't bet)
+Seat 5: f0b326bb (small blind) folded before Flop
+Seat 6: f8941516 (big blind) folded before Flop
+
+
+Poker Hand #HD2710250704: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:13:07
+Table 'NLHWhite43' 6-max Seat #3 is the button
+Seat 1: e274389 ($2.41 in chips)
+Seat 2: 1a9c8e6a ($2 in chips)
+Seat 3: Hero ($1.97 in chips)
+Seat 4: 822bc1f1 ($2 in chips)
+Seat 5: f0b326bb ($0.73 in chips)
+Seat 6: f8941516 ($0.9 in chips)
+822bc1f1: posts small blind $0.01
+f0b326bb: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [Ac Js]
+Dealt to 822bc1f1 
+Dealt to f0b326bb 
+Dealt to f8941516 
+f8941516: calls $0.02
+e274389: folds
+1a9c8e6a: folds
+Hero: raises $0.04 to $0.06
+822bc1f1: folds
+f0b326bb: folds
+f8941516: folds
+Uncalled bet ($0.04) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.07 from pot
+*** SUMMARY ***
+Total pot $0.07 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: e274389 folded before Flop (didn't bet)
+Seat 2: 1a9c8e6a folded before Flop (didn't bet)
+Seat 3: Hero (button) collected ($0.07)
+Seat 4: 822bc1f1 (small blind) folded before Flop
+Seat 5: f0b326bb (big blind) folded before Flop
+Seat 6: f8941516 folded before Flop
+
+
+Poker Hand #HD2710250667: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:12:42
+Table 'NLHWhite43' 6-max Seat #2 is the button
+Seat 1: e274389 ($2.41 in chips)
+Seat 2: 1a9c8e6a ($2 in chips)
+Seat 3: Hero ($1.93 in chips)
+Seat 4: 822bc1f1 ($2 in chips)
+Seat 5: f0b326bb ($0.73 in chips)
+Seat 6: f8941516 ($0.92 in chips)
+Hero: posts small blind $0.01
+822bc1f1: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [Kd Jc]
+Dealt to 822bc1f1 
+Dealt to f0b326bb 
+Dealt to f8941516 
+f0b326bb: folds
+f8941516: calls $0.02
+e274389: folds
+1a9c8e6a: folds
+Hero: raises $0.03 to $0.05
+822bc1f1: folds
+f8941516: folds
+Uncalled bet ($0.03) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.06 from pot
+*** SUMMARY ***
+Total pot $0.06 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: e274389 folded before Flop (didn't bet)
+Seat 2: 1a9c8e6a (button) folded before Flop (didn't bet)
+Seat 3: Hero (small blind) collected ($0.06)
+Seat 4: 822bc1f1 (big blind) folded before Flop
+Seat 5: f0b326bb folded before Flop (didn't bet)
+Seat 6: f8941516 folded before Flop
+
+
+Poker Hand #HD2710250635: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:12:32
+Table 'NLHWhite43' 6-max Seat #1 is the button
+Seat 1: e274389 ($2.41 in chips)
+Seat 2: 1a9c8e6a ($2.01 in chips)
+Seat 3: Hero ($1.92 in chips)
+Seat 5: f0b326bb ($0.73 in chips)
+Seat 6: f8941516 ($0.92 in chips)
+1a9c8e6a: posts small blind $0.01
+Hero: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [Jd Tc]
+Dealt to f0b326bb 
+Dealt to f8941516 
+f0b326bb: folds
+f8941516: folds
+e274389: folds
+1a9c8e6a: folds
+Uncalled bet ($0.01) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.02 from pot
+*** SUMMARY ***
+Total pot $0.02 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: e274389 (button) folded before Flop (didn't bet)
+Seat 2: 1a9c8e6a (small blind) folded before Flop
+Seat 3: Hero (big blind) collected ($0.02)
+Seat 5: f0b326bb folded before Flop (didn't bet)
+Seat 6: f8941516 folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710250613: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:12:16
+Table 'NLHWhite43' 6-max Seat #6 is the button
+Seat 1: e274389 ($2.42 in chips)
+Seat 2: 1a9c8e6a ($2 in chips)
+Seat 3: Hero ($1.92 in chips)
+Seat 5: f0b326bb ($0.73 in chips)
+Seat 6: f8941516 ($0.92 in chips)
+e274389: posts small blind $0.01
+1a9c8e6a: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [Qs 2s]
+Dealt to f0b326bb 
+Dealt to f8941516 
+Hero: folds
+f0b326bb: folds
+f8941516: folds
+e274389: folds
+Uncalled bet ($0.01) returned to 1a9c8e6a
+*** SHOWDOWN ***
+1a9c8e6a collected $0.02 from pot
+*** SUMMARY ***
+Total pot $0.02 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: e274389 (small blind) folded before Flop
+Seat 2: 1a9c8e6a (big blind) collected ($0.02)
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 5: f0b326bb folded before Flop (didn't bet)
+Seat 6: f8941516 (button) folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710250580: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:12:03
+Table 'NLHWhite43' 6-max Seat #5 is the button
+Seat 1: e274389 ($2.41 in chips)
+Seat 2: 1a9c8e6a ($2 in chips)
+Seat 3: Hero ($1.92 in chips)
+Seat 5: f0b326bb ($0.73 in chips)
+Seat 6: f8941516 ($0.93 in chips)
+f8941516: posts small blind $0.01
+e274389: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [2s 7c]
+Dealt to f0b326bb 
+Dealt to f8941516 
+1a9c8e6a: folds
+Hero: folds
+f0b326bb: folds
+f8941516: folds
+Uncalled bet ($0.01) returned to e274389
+*** SHOWDOWN ***
+e274389 collected $0.02 from pot
+*** SUMMARY ***
+Total pot $0.02 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: e274389 (big blind) collected ($0.02)
+Seat 2: 1a9c8e6a folded before Flop (didn't bet)
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 5: f0b326bb (button) folded before Flop (didn't bet)
+Seat 6: f8941516 (small blind) folded before Flop
+
+
+Poker Hand #HD2710250554: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:11:53
+Table 'NLHWhite43' 6-max Seat #3 is the button
+Seat 1: e274389 ($2.41 in chips)
+Seat 2: 1a9c8e6a ($2 in chips)
+Seat 3: Hero ($1.92 in chips)
+Seat 5: f0b326bb ($0.74 in chips)
+Seat 6: f8941516 ($0.92 in chips)
+f0b326bb: posts small blind $0.01
+f8941516: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [3s Kc]
+Dealt to f0b326bb 
+Dealt to f8941516 
+e274389: folds
+1a9c8e6a: folds
+Hero: folds
+f0b326bb: folds
+Uncalled bet ($0.01) returned to f8941516
+*** SHOWDOWN ***
+f8941516 collected $0.02 from pot
+*** SUMMARY ***
+Total pot $0.02 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: e274389 folded before Flop (didn't bet)
+Seat 2: 1a9c8e6a folded before Flop (didn't bet)
+Seat 3: Hero (button) folded before Flop (didn't bet)
+Seat 5: f0b326bb (small blind) folded before Flop
+Seat 6: f8941516 (big blind) collected ($0.02)
+
+
+Poker Hand #HD2710250526: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:11:40
+Table 'NLHWhite43' 6-max Seat #2 is the button
+Seat 1: e274389 ($2.41 in chips)
+Seat 2: 1a9c8e6a ($2 in chips)
+Seat 3: Hero ($1.9 in chips)
+Seat 5: f0b326bb ($0.76 in chips)
+Seat 6: f8941516 ($0.92 in chips)
+Hero: posts small blind $0.01
+f0b326bb: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [6c Ac]
+Dealt to f0b326bb 
+Dealt to f8941516 
+f8941516: folds
+e274389: folds
+1a9c8e6a: folds
+Hero: raises $0.03 to $0.05
+f0b326bb: folds
+Uncalled bet ($0.03) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.04 from pot
+*** SUMMARY ***
+Total pot $0.04 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: e274389 folded before Flop (didn't bet)
+Seat 2: 1a9c8e6a (button) folded before Flop (didn't bet)
+Seat 3: Hero (small blind) collected ($0.04)
+Seat 5: f0b326bb (big blind) folded before Flop
+Seat 6: f8941516 folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710250439: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:11:07
+Table 'NLHWhite43' 6-max Seat #1 is the button
+Seat 1: e274389 ($2.09 in chips)
+Seat 2: 1a9c8e6a ($2.22 in chips)
+Seat 3: Hero ($1.92 in chips)
+Seat 5: f0b326bb ($0.76 in chips)
+Seat 6: f8941516 ($0.92 in chips)
+1a9c8e6a: posts small blind $0.01
+Hero: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [9h 9s]
+Dealt to f0b326bb 
+Dealt to f8941516 
+f0b326bb: folds
+f8941516: folds
+e274389: raises $0.04 to $0.06
+1a9c8e6a: raises $0.13 to $0.19
+Hero: folds
+e274389: calls $0.13
+*** FLOP *** [Kc 6c 3c]
+1a9c8e6a: bets $0.16
+e274389: calls $0.16
+*** TURN *** [Kc 6c 3c] [7s]
+1a9c8e6a: checks
+e274389: bets $0.36
+1a9c8e6a: folds
+Uncalled bet ($0.36) returned to e274389
+*** SHOWDOWN ***
+e274389 collected $0.67 from pot
+*** SUMMARY ***
+Total pot $0.72 | Rake $0.03 | Jackpot $0.02 | Bingo $0 | Fortune $0 | Tax $0
+Board [Kc 6c 3c 7s]
+Seat 1: e274389 (button) won ($0.67)
+Seat 2: 1a9c8e6a (small blind) folded on the Turn
+Seat 3: Hero (big blind) folded before Flop
+Seat 5: f0b326bb folded before Flop (didn't bet)
+Seat 6: f8941516 folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710250402: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:10:51
+Table 'NLHWhite43' 6-max Seat #6 is the button
+Seat 1: e274389 ($2.1 in chips)
+Seat 2: 1a9c8e6a ($2.24 in chips)
+Seat 3: Hero ($1.92 in chips)
+Seat 5: f0b326bb ($0.76 in chips)
+Seat 6: f8941516 ($0.89 in chips)
+e274389: posts small blind $0.01
+1a9c8e6a: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [7h Js]
+Dealt to f0b326bb 
+Dealt to f8941516 
+Hero: folds
+f0b326bb: folds
+f8941516: raises $0.02 to $0.04
+e274389: folds
+1a9c8e6a: folds
+Uncalled bet ($0.02) returned to f8941516
+*** SHOWDOWN ***
+f8941516 collected $0.05 from pot
+*** SUMMARY ***
+Total pot $0.05 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: e274389 (small blind) folded before Flop
+Seat 2: 1a9c8e6a (big blind) folded before Flop
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 5: f0b326bb folded before Flop (didn't bet)
+Seat 6: f8941516 (button) collected ($0.05)
+
+
+Poker Hand #HD2710250337: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:10:23
+Table 'NLHWhite43' 6-max Seat #5 is the button
+Seat 1: e274389 ($2.05 in chips)
+Seat 2: 1a9c8e6a ($2.24 in chips)
+Seat 3: Hero ($1.92 in chips)
+Seat 5: f0b326bb ($0.8 in chips)
+Seat 6: f8941516 ($0.9 in chips)
+f8941516: posts small blind $0.01
+e274389: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [Qs 4d]
+Dealt to f0b326bb 
+Dealt to f8941516 
+1a9c8e6a: folds
+Hero: folds
+f0b326bb: raises $0.02 to $0.04
+f8941516: folds
+e274389: calls $0.02
+*** FLOP *** [Ks Ah Ac]
+e274389: bets $0.05
+f0b326bb: folds
+Uncalled bet ($0.05) returned to e274389
+*** SHOWDOWN ***
+e274389 collected $0.09 from pot
+*** SUMMARY ***
+Total pot $0.09 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [Ks Ah Ac]
+Seat 1: e274389 (big blind) won ($0.09)
+Seat 2: 1a9c8e6a folded before Flop (didn't bet)
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 5: f0b326bb (button) folded on the Flop
+Seat 6: f8941516 (small blind) folded before Flop
+
+
+Poker Hand #HD2710250178: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:09:21
+Table 'NLHWhite43' 6-max Seat #3 is the button
+Seat 1: e274389 ($2.09 in chips)
+Seat 2: 1a9c8e6a ($2.24 in chips)
+Seat 3: Hero ($1.78 in chips)
+Seat 5: f0b326bb ($0.81 in chips)
+Seat 6: f8941516 ($1 in chips)
+f0b326bb: posts small blind $0.01
+f8941516: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [Qs Tc]
+Dealt to f0b326bb 
+Dealt to f8941516 
+e274389: raises $0.02 to $0.04
+1a9c8e6a: folds
+Hero: calls $0.04
+f0b326bb: folds
+f8941516: calls $0.02
+*** FLOP *** [8s 5s 5d]
+f8941516: checks
+e274389: checks
+Hero: checks
+*** TURN *** [8s 5s 5d] [4s]
+f8941516: checks
+e274389: checks
+Hero: bets $0.06
+f8941516: calls $0.06
+e274389: folds
+*** RIVER *** [8s 5s 5d 4s] [6c]
+f8941516: checks
+Hero: bets $0.17
+f8941516: folds
+Uncalled bet ($0.17) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.24 from pot
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.01 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [8s 5s 5d 4s 6c]
+Seat 1: e274389 folded on the Turn
+Seat 2: 1a9c8e6a folded before Flop (didn't bet)
+Seat 3: Hero (button) won ($0.24)
+Seat 5: f0b326bb (small blind) folded before Flop
+Seat 6: f8941516 (big blind) folded on the River
+
+
+Poker Hand #HD2710250121: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:08:58
+Table 'NLHWhite43' 6-max Seat #2 is the button
+Seat 1: e274389 ($2.09 in chips)
+Seat 2: 1a9c8e6a ($2.24 in chips)
+Seat 3: Hero ($1.76 in chips)
+Seat 5: f0b326bb ($0.83 in chips)
+Seat 6: f8941516 ($1 in chips)
+Hero: posts small blind $0.01
+f0b326bb: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [6d As]
+Dealt to f0b326bb 
+Dealt to f8941516 
+f8941516: folds
+e274389: folds
+1a9c8e6a: folds
+Hero: raises $0.04 to $0.06
+f0b326bb: folds
+Uncalled bet ($0.04) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.04 from pot
+*** SUMMARY ***
+Total pot $0.04 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: e274389 folded before Flop (didn't bet)
+Seat 2: 1a9c8e6a (button) folded before Flop (didn't bet)
+Seat 3: Hero (small blind) collected ($0.04)
+Seat 5: f0b326bb (big blind) folded before Flop
+Seat 6: f8941516 folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710250022: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:08:15
+Table 'NLHWhite43' 6-max Seat #1 is the button
+Seat 1: e274389 ($2.09 in chips)
+Seat 2: 1a9c8e6a ($2.19 in chips)
+Seat 3: Hero ($1.81 in chips)
+Seat 5: f0b326bb ($0.83 in chips)
+Seat 6: f8941516 ($1 in chips)
+1a9c8e6a: posts small blind $0.01
+Hero: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [Ks Jd]
+Dealt to f0b326bb 
+Dealt to f8941516 
+f0b326bb: folds
+f8941516: folds
+e274389: folds
+1a9c8e6a: raises $0.03 to $0.05
+Hero: calls $0.03
+*** FLOP *** [2s 4h 3h]
+1a9c8e6a: checks
+Hero: checks
+*** TURN *** [2s 4h 3h] [3d]
+1a9c8e6a: checks
+Hero: checks
+*** RIVER *** [2s 4h 3h 3d] [7c]
+1a9c8e6a: checks
+Hero: checks
+1a9c8e6a: shows [Ah Qs] (a pair of Threes)
+Hero: shows [Ks Jd] (a pair of Threes)
+*** SHOWDOWN ***
+1a9c8e6a collected $0.1 from pot
+*** SUMMARY ***
+Total pot $0.1 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [2s 4h 3h 3d 7c]
+Seat 1: e274389 (button) folded before Flop (didn't bet)
+Seat 2: 1a9c8e6a (small blind) showed [Ah Qs] and won ($0.1) with a pair of Threes
+Seat 3: Hero (big blind) showed [Ks Jd] and lost with a pair of Threes
+Seat 5: f0b326bb folded before Flop (didn't bet)
+Seat 6: f8941516 folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710249980: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:07:58
+Table 'NLHWhite43' 6-max Seat #6 is the button
+Seat 1: e274389 ($2.07 in chips)
+Seat 2: 1a9c8e6a ($2.21 in chips)
+Seat 3: Hero ($1.81 in chips)
+Seat 5: f0b326bb ($0.83 in chips)
+Seat 6: f8941516 ($1 in chips)
+e274389: posts small blind $0.01
+1a9c8e6a: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [8c 4d]
+Dealt to f0b326bb 
+Dealt to f8941516 
+Hero: folds
+f0b326bb: folds
+f8941516: folds
+e274389: raises $0.04 to $0.06
+1a9c8e6a: folds
+Uncalled bet ($0.04) returned to e274389
+*** SHOWDOWN ***
+e274389 collected $0.04 from pot
+*** SUMMARY ***
+Total pot $0.04 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: e274389 (small blind) collected ($0.04)
+Seat 2: 1a9c8e6a (big blind) folded before Flop
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 5: f0b326bb folded before Flop (didn't bet)
+Seat 6: f8941516 (button) folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710249955: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:07:48
+Table 'NLHWhite43' 6-max Seat #5 is the button
+Seat 1: e274389 ($2.09 in chips)
+Seat 2: 1a9c8e6a ($2.21 in chips)
+Seat 3: Hero ($1.81 in chips)
+Seat 5: f0b326bb ($0.8 in chips)
+Seat 6: f8941516 ($1.01 in chips)
+f8941516: posts small blind $0.01
+e274389: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [8s 2h]
+Dealt to f0b326bb 
+Dealt to f8941516 
+1a9c8e6a: folds
+Hero: folds
+f0b326bb: raises $0.02 to $0.04
+f8941516: folds
+e274389: folds
+Uncalled bet ($0.02) returned to f0b326bb
+*** SHOWDOWN ***
+f0b326bb collected $0.05 from pot
+*** SUMMARY ***
+Total pot $0.05 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: e274389 (big blind) folded before Flop
+Seat 2: 1a9c8e6a folded before Flop (didn't bet)
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 5: f0b326bb (button) collected ($0.05)
+Seat 6: f8941516 (small blind) folded before Flop
+
+
+Poker Hand #HD2710249925: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:07:34
+Table 'NLHWhite43' 6-max Seat #3 is the button
+Seat 1: e274389 ($2.06 in chips)
+Seat 2: 1a9c8e6a ($2.21 in chips)
+Seat 3: Hero ($1.81 in chips)
+Seat 5: f0b326bb ($0.81 in chips)
+Seat 6: f8941516 ($1.03 in chips)
+f0b326bb: posts small blind $0.01
+f8941516: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [5h 2s]
+Dealt to f0b326bb 
+Dealt to f8941516 
+e274389: raises $0.02 to $0.04
+1a9c8e6a: folds
+Hero: folds
+f0b326bb: folds
+f8941516: folds
+Uncalled bet ($0.02) returned to e274389
+*** SHOWDOWN ***
+e274389 collected $0.05 from pot
+*** SUMMARY ***
+Total pot $0.05 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: e274389 collected ($0.05)
+Seat 2: 1a9c8e6a folded before Flop (didn't bet)
+Seat 3: Hero (button) folded before Flop (didn't bet)
+Seat 5: f0b326bb (small blind) folded before Flop
+Seat 6: f8941516 (big blind) folded before Flop
+
+
+Poker Hand #HD2710249900: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:07:23
+Table 'NLHWhite43' 6-max Seat #2 is the button
+Seat 1: e274389 ($2.03 in chips)
+Seat 2: 1a9c8e6a ($2.21 in chips)
+Seat 3: Hero ($1.82 in chips)
+Seat 5: f0b326bb ($0.83 in chips)
+Seat 6: f8941516 ($1.03 in chips)
+Hero: posts small blind $0.01
+f0b326bb: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [2s 8h]
+Dealt to f0b326bb 
+Dealt to f8941516 
+f8941516: folds
+e274389: raises $0.04 to $0.06
+1a9c8e6a: folds
+Hero: folds
+f0b326bb: folds
+Uncalled bet ($0.04) returned to e274389
+*** SHOWDOWN ***
+e274389 collected $0.05 from pot
+*** SUMMARY ***
+Total pot $0.05 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: e274389 collected ($0.05)
+Seat 2: 1a9c8e6a (button) folded before Flop (didn't bet)
+Seat 3: Hero (small blind) folded before Flop
+Seat 5: f0b326bb (big blind) folded before Flop
+Seat 6: f8941516 folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710249872: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:07:10
+Table 'NLHWhite43' 6-max Seat #1 is the button
+Seat 1: e274389 ($2.03 in chips)
+Seat 2: 1a9c8e6a ($2.22 in chips)
+Seat 3: Hero ($1.81 in chips)
+Seat 5: f0b326bb ($0.83 in chips)
+Seat 6: f8941516 ($1.03 in chips)
+1a9c8e6a: posts small blind $0.01
+Hero: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [7d 5h]
+Dealt to f0b326bb 
+Dealt to f8941516 
+f0b326bb: folds
+f8941516: folds
+e274389: folds
+1a9c8e6a: folds
+Uncalled bet ($0.01) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.02 from pot
+*** SUMMARY ***
+Total pot $0.02 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: e274389 (button) folded before Flop (didn't bet)
+Seat 2: 1a9c8e6a (small blind) folded before Flop
+Seat 3: Hero (big blind) collected ($0.02)
+Seat 5: f0b326bb folded before Flop (didn't bet)
+Seat 6: f8941516 folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710249843: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:07:00
+Table 'NLHWhite43' 6-max Seat #6 is the button
+Seat 1: e274389 ($2.04 in chips)
+Seat 2: 1a9c8e6a ($2.21 in chips)
+Seat 3: Hero ($1.81 in chips)
+Seat 5: f0b326bb ($0.83 in chips)
+Seat 6: f8941516 ($1.03 in chips)
+e274389: posts small blind $0.01
+1a9c8e6a: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [6s Qd]
+Dealt to f0b326bb 
+Dealt to f8941516 
+Hero: folds
+f0b326bb: folds
+f8941516: folds
+e274389: folds
+Uncalled bet ($0.01) returned to 1a9c8e6a
+*** SHOWDOWN ***
+1a9c8e6a collected $0.02 from pot
+*** SUMMARY ***
+Total pot $0.02 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: e274389 (small blind) folded before Flop
+Seat 2: 1a9c8e6a (big blind) collected ($0.02)
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 5: f0b326bb folded before Flop (didn't bet)
+Seat 6: f8941516 (button) folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710249804: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:06:45
+Table 'NLHWhite43' 6-max Seat #5 is the button
+Seat 1: e274389 ($2.06 in chips)
+Seat 2: 1a9c8e6a ($2.21 in chips)
+Seat 3: Hero ($1.78 in chips)
+Seat 5: f0b326bb ($0.83 in chips)
+Seat 6: f8941516 ($1.04 in chips)
+f8941516: posts small blind $0.01
+e274389: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [Ah Kd]
+Dealt to f0b326bb 
+Dealt to f8941516 
+1a9c8e6a: folds
+Hero: raises $0.03 to $0.05
+f0b326bb: folds
+f8941516: folds
+e274389: folds
+Uncalled bet ($0.03) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.05 from pot
+*** SUMMARY ***
+Total pot $0.05 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: e274389 (big blind) folded before Flop
+Seat 2: 1a9c8e6a folded before Flop (didn't bet)
+Seat 3: Hero collected ($0.05)
+Seat 5: f0b326bb (button) folded before Flop (didn't bet)
+Seat 6: f8941516 (small blind) folded before Flop
+
+
+Poker Hand #HD2710249774: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:06:31
+Table 'NLHWhite43' 6-max Seat #3 is the button
+Seat 1: e274389 ($2.03 in chips)
+Seat 2: 1a9c8e6a ($2.21 in chips)
+Seat 3: Hero ($1.78 in chips)
+Seat 5: f0b326bb ($0.84 in chips)
+Seat 6: f8941516 ($1.06 in chips)
+f0b326bb: posts small blind $0.01
+f8941516: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [Qs 6d]
+Dealt to f0b326bb 
+Dealt to f8941516 
+e274389: raises $0.02 to $0.04
+1a9c8e6a: folds
+Hero: folds
+f0b326bb: folds
+f8941516: folds
+Uncalled bet ($0.02) returned to e274389
+*** SHOWDOWN ***
+e274389 collected $0.05 from pot
+*** SUMMARY ***
+Total pot $0.05 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: e274389 collected ($0.05)
+Seat 2: 1a9c8e6a folded before Flop (didn't bet)
+Seat 3: Hero (button) folded before Flop (didn't bet)
+Seat 5: f0b326bb (small blind) folded before Flop
+Seat 6: f8941516 (big blind) folded before Flop
+
+
+Poker Hand #HD2710249715: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:06:09
+Table 'NLHWhite43' 6-max Seat #2 is the button
+Seat 1: e274389 ($2.09 in chips)
+Seat 2: 1a9c8e6a ($2.12 in chips)
+Seat 3: Hero ($1.79 in chips)
+Seat 5: f0b326bb ($0.86 in chips)
+Hero: posts small blind $0.01
+f0b326bb: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [5h Kh]
+Dealt to f0b326bb 
+e274389: raises $0.04 to $0.06
+1a9c8e6a: calls $0.06
+Hero: folds
+f0b326bb: folds
+*** FLOP *** [5d 3s 6s]
+e274389: checks
+1a9c8e6a: bets $0.06
+e274389: folds
+Uncalled bet ($0.06) returned to 1a9c8e6a
+*** SHOWDOWN ***
+1a9c8e6a collected $0.15 from pot
+*** SUMMARY ***
+Total pot $0.15 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [5d 3s 6s]
+Seat 1: e274389 folded on the Flop
+Seat 2: 1a9c8e6a (button) won ($0.15)
+Seat 3: Hero (small blind) folded before Flop
+Seat 5: f0b326bb (big blind) folded before Flop
+
+
+Poker Hand #HD2710249687: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:05:56
+Table 'NLHWhite43' 6-max Seat #1 is the button
+Seat 1: e274389 ($2.09 in chips)
+Seat 2: 1a9c8e6a ($2.13 in chips)
+Seat 3: Hero ($1.81 in chips)
+Seat 5: f0b326bb ($0.83 in chips)
+1a9c8e6a: posts small blind $0.01
+Hero: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [3h 9s]
+Dealt to f0b326bb 
+f0b326bb: raises $0.02 to $0.04
+e274389: folds
+1a9c8e6a: folds
+Hero: folds
+Uncalled bet ($0.02) returned to f0b326bb
+*** SHOWDOWN ***
+f0b326bb collected $0.05 from pot
+*** SUMMARY ***
+Total pot $0.05 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: e274389 (button) folded before Flop (didn't bet)
+Seat 2: 1a9c8e6a (small blind) folded before Flop
+Seat 3: Hero (big blind) folded before Flop
+Seat 5: f0b326bb collected ($0.05)
+
+
+Poker Hand #HD2710249665: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:05:48
+Table 'NLHWhite43' 6-max Seat #5 is the button
+Seat 1: e274389 ($2.1 in chips)
+Seat 2: 1a9c8e6a ($2.12 in chips)
+Seat 3: Hero ($1.81 in chips)
+Seat 5: f0b326bb ($0.83 in chips)
+e274389: posts small blind $0.01
+1a9c8e6a: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [5s 3s]
+Dealt to f0b326bb 
+Hero: folds
+f0b326bb: folds
+e274389: folds
+Uncalled bet ($0.01) returned to 1a9c8e6a
+*** SHOWDOWN ***
+1a9c8e6a collected $0.02 from pot
+*** SUMMARY ***
+Total pot $0.02 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: e274389 (small blind) folded before Flop
+Seat 2: 1a9c8e6a (big blind) collected ($0.02)
+Seat 3: Hero folded before Flop (didn't bet)
+Seat 5: f0b326bb (button) folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710249565: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:05:07
+Table 'NLHWhite43' 6-max Seat #3 is the button
+Seat 1: e274389 ($2.1 in chips)
+Seat 2: 1a9c8e6a ($2.17 in chips)
+Seat 3: Hero ($1.81 in chips)
+Seat 5: f0b326bb ($0.84 in chips)
+Seat 6: 88c0c919 ($0.56 in chips)
+f0b326bb: posts small blind $0.01
+88c0c919: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [Jh 3h]
+Dealt to f0b326bb 
+Dealt to 88c0c919 
+e274389: folds
+1a9c8e6a: raises $0.03 to $0.05
+Hero: folds
+f0b326bb: folds
+88c0c919: calls $0.03
+*** FLOP *** [7h 2s 4h]
+88c0c919: checks
+1a9c8e6a: checks
+*** TURN *** [7h 2s 4h] [8c]
+88c0c919: checks
+1a9c8e6a: checks
+*** RIVER *** [7h 2s 4h 8c] [Ks]
+88c0c919: bets $0.04
+1a9c8e6a: folds
+Uncalled bet ($0.04) returned to 88c0c919
+*** SHOWDOWN ***
+88c0c919 collected $0.11 from pot
+*** SUMMARY ***
+Total pot $0.11 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [7h 2s 4h 8c Ks]
+Seat 1: e274389 folded before Flop (didn't bet)
+Seat 2: 1a9c8e6a folded on the River
+Seat 3: Hero (button) folded before Flop (didn't bet)
+Seat 5: f0b326bb (small blind) folded before Flop
+Seat 6: 88c0c919 (big blind) won ($0.11)
+
+
+Poker Hand #HD2710249516: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:04:42
+Table 'NLHWhite43' 6-max Seat #2 is the button
+Seat 1: e274389 ($2.07 in chips)
+Seat 2: 1a9c8e6a ($2.17 in chips)
+Seat 3: Hero ($1.82 in chips)
+Seat 5: f0b326bb ($0.86 in chips)
+Seat 6: 88c0c919 ($0.56 in chips)
+Hero: posts small blind $0.01
+f0b326bb: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [6c 2s]
+Dealt to f0b326bb 
+Dealt to 88c0c919 
+88c0c919: folds
+e274389: raises $0.04 to $0.06
+1a9c8e6a: folds
+Hero: folds
+f0b326bb: folds
+Uncalled bet ($0.04) returned to e274389
+*** SHOWDOWN ***
+e274389 collected $0.05 from pot
+*** SUMMARY ***
+Total pot $0.05 | Rake $0 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Seat 1: e274389 collected ($0.05)
+Seat 2: 1a9c8e6a (button) folded before Flop (didn't bet)
+Seat 3: Hero (small blind) folded before Flop
+Seat 5: f0b326bb (big blind) folded before Flop
+Seat 6: 88c0c919 folded before Flop (didn't bet)
+
+
+Poker Hand #HD2710249388: Hold'em No Limit ($0.01/$0.02) - 2026/02/01 08:03:49
+Table 'NLHWhite43' 6-max Seat #1 is the button
+Seat 1: e274389 ($2.07 in chips)
+Seat 2: 1a9c8e6a ($2 in chips)
+Seat 3: Hero ($2 in chips)
+Seat 5: f0b326bb ($0.86 in chips)
+Seat 6: 88c0c919 ($0.56 in chips)
+1a9c8e6a: posts small blind $0.01
+Hero: posts big blind $0.02
+*** HOLE CARDS ***
+Dealt to e274389 
+Dealt to 1a9c8e6a 
+Dealt to Hero [9c 7h]
+Dealt to f0b326bb 
+Dealt to 88c0c919 
+f0b326bb: folds
+88c0c919: folds
+e274389: folds
+1a9c8e6a: raises $0.03 to $0.05
+Hero: calls $0.03
+*** FLOP *** [Js 4h Jh]
+1a9c8e6a: bets $0.04
+Hero: calls $0.04
+*** TURN *** [Js 4h Jh] [8s]
+1a9c8e6a: checks
+Hero: bets $0.09
+1a9c8e6a: calls $0.09
+*** RIVER *** [Js 4h Jh 8s] [7s]
+1a9c8e6a: checks
+Hero: checks
+1a9c8e6a: shows [Qh Qc] (two pair, Queens and Jacks)
+Hero: shows [9c 7h] (two pair, Jacks and Sevens)
+*** SHOWDOWN ***
+1a9c8e6a collected $0.35 from pot
+*** SUMMARY ***
+Total pot $0.36 | Rake $0.01 | Jackpot $0 | Bingo $0 | Fortune $0 | Tax $0
+Board [Js 4h Jh 8s 7s]
+Seat 1: e274389 (button) folded before Flop (didn't bet)
+Seat 2: 1a9c8e6a (small blind) showed [Qh Qc] and won ($0.35) with two pair, Queens and Jacks
+Seat 3: Hero (big blind) showed [9c 7h] and lost with two pair, Jacks and Sevens
+Seat 5: f0b326bb folded before Flop (didn't bet)
+Seat 6: 88c0c919 folded before Flop (didn't bet)
+
+
