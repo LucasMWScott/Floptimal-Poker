@@ -1,0 +1,12 @@
+# GTO Analyzer — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# Core
+pandas>=2.0.0
+customtkinter>=5.2.0
+
+# ML (optional — only needed for surrogate model)
+# torch>=2.0.0
+
+# Dev / testing
+pytest>=7.0.0
